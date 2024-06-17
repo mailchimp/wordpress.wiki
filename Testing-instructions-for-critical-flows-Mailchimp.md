@@ -138,8 +138,6 @@ Upon entering the correct API key and clicking on the connect button, the WordPr
 
 **Mailchimp setting > Custom styling**
 
-### Enabled? 
-
 **Test steps:**
 
 1. Navigate to WordPress Admin Dashboard.
