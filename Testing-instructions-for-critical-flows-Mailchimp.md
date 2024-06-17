@@ -136,3 +136,30 @@ Upon entering the correct API key and clicking on the connect button, the WordPr
 
 ---
 
+**Mailchimp setting > Custom styling**
+
+### Enabled? 
+
+**Test steps:**
+
+1. Navigate to WordPress Admin Dashboard.
+2. Navigate to Settings> Mailchimp setup 
+3. Navigate to Custom styling
+4. Checkmark the option to enable the custom styling 
+5. Save the setting
+
+**Expected Result:**
+
+1. Able to customize various aspects of the Mailchimp subscription form, such as border styles (width, color), background colors, and text color.
+2. Verify that changes made to these styling options are applied consistently across all the Mailchimp subscription forms.
+3. Custom styling should not interfere with the functionality of the subscription form.
+4. If there are any predefined default styles from Mailchimp, they should be overridden by the custom styles set through this setting.
+
+<details>
+  <summary>Video</summary>
+
+https://github.com/mailchimp/wordpress/assets/67687255/e9cd150e-3f5d-4b5b-966b-51628c715e55
+
+</details>
+
+
