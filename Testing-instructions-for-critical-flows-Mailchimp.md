@@ -74,4 +74,6 @@ Upon entering the correct API key and clicking on the connect button, the WordPr
 
 ![image](https://github.com/mailchimp/wordpress/assets/67687255/bcd58bdf-353d-426d-8698-ddeab5bb6971)
 
+![image](https://github.com/mailchimp/wordpress/assets/67687255/b890cb80-8f99-4221-86ce-16832a6a2490)
+
 </details>
