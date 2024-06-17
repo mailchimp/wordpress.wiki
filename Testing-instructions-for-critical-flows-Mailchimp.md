@@ -107,3 +107,32 @@ Upon entering the correct API key and clicking on the connect button, the WordPr
 
 </details>
  
+---
+
+**Mailchimp setting > Remove Mailchimp CSS**
+
+**Test steps:**
+
+1. Navigate to WordPress Admin Dashboard.
+2. Navigate to Settings> Mailchimp setup 
+3. Navigate to Remove Mailchimp CSS
+4. Checkmark the option to remove Mailchimp CSS styles from the subscription form.
+5. Click on update subscribe form settings
+
+**Expected Result:**
+
+1. Upon checking the "Remove Mailchimp CSS" option and updating the settings, all Mailchimp-provided CSS styles should be disabled or removed from the subscription form.
+2. Verify that the subscription form now uses default styles provided by your WordPress theme or any custom styles applied separately.
+
+
+<details>
+  <summary>Screenshot</summary>
+
+![image](https://github.com/mailchimp/wordpress/assets/67687255/12d841a1-b540-427a-a2f2-c032d00561c5)
+
+![image](https://github.com/mailchimp/wordpress/assets/67687255/9f589f78-22e9-4666-a344-35444a3863db)
+
+</details>
+
+---
+
