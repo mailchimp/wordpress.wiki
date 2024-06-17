@@ -230,3 +230,20 @@ If Enabled (Double Opt-In is Recommended):
 1. Upon clicking the confirmation link in the email, the subscriber's email address should be confirmed and added to the Mailchimp audience or list.
 
 
+If Disabled:
+
+1. Subscribers added via the plugin will be directly added to the Mailchimp audience or list without requiring confirmation of their email address.
+
+---
+
+### Mailchimp setting > List Options > Update existing subscribers?
+
+**Test steps:**
+
+1. Navigate to WordPress Admin Dashboard.
+2. Navigate to Settings> Mailchimp setup 
+3. Navigate to List Options > Update existing subscribers?
+4. Checkmark the option to enable or disable
+5. Click on "Update subscribe form setting" 
+
+**Expected Result:**
