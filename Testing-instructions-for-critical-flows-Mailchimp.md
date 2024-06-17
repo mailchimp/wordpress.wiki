@@ -12,4 +12,26 @@ The plugin should be installed without any error
 
 ---
 
+### Mailchimp setup
 
+**Pre-requisites**
+
+1. Create an account in [Mailchimp](https://mailchimp.com/)
+2. Goto profile dropdown > Account & Billing
+3. Navigate the "Extra" Menu > Select API
+4. Create a New API key
+
+**Test Steps**
+
+1. Goto Wp-admin dashboard
+2. Settings > Mailchimp setup > Connect to Mailchimp
+3. Enter the API key
+4. Click on the connect button
+
+![image](https://github.com/mailchimp/wordpress/assets/67687255/d12491a6-6dc2-409a-b98c-2f3f4a222820)
+
+![image](https://github.com/mailchimp/wordpress/assets/67687255/e0a7a495-8c8f-4eda-8f97-8a666a7ff958)
+
+**Expected Result:**
+
+Upon entering the correct API key and clicking on the connect button, the WordPress site should establish a successful connection with Mailchimp.
