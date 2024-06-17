@@ -247,3 +247,48 @@ If Disabled:
 5. Click on "Update subscribe form setting" 
 
 **Expected Result:**
+If Enabled:
+
+1. Existing subscriber records in the Mailchimp audience or list should be updated with the new information.
+2. Verify that existing subscriber data is updated accurately without creating duplicate records.
+
+If Disabled:
+
+2. New data submitted via the plugin should not update existing subscriber records in the Mailchimp audience or list.
+
+---
+
+### Mailchimp setting > List Options > Include Unsubscribe link?
+
+**Test steps:**
+
+1. Navigate to WordPress Admin Dashboard.
+2. Navigate to Settings> Mailchimp setup 
+3. Navigate to List Options > Include Unsubscribe link?
+4. Checkmark the option to enable or disable
+5. Click on "Update subscribe form setting" 
+6. Goto front side and click on "unsubscribe from list"
+7. After clicking the unsubscribe link, you should be redirected to a confirmation page or a Mailchimp-hosted page where you can confirm your email address to unsubscribe request.
+8. On the unsubscribe confirmation page, enter the email address you wish to unsubscribe from the list.
+9. Click on the "Unsubscribe" button or similar action to confirm your decision to unsubscribe.
+
+**Expected Result:**
+If Enabled:
+
+1. Emails sent through Mailchimp should include an unsubscribe link that allows recipients to easily opt-out from future communications.
+2. After entering the email address and clicking "Unsubscribe," Mailchimp should process the request and confirm the successful unsubscribe action.
+3. Upon searching for the email address in the Mailchimp audience or list, the status should reflect as "Unsubscribed".
+
+If Disabled:
+1. The "unsubscribe from list" link should disappear.
+
+<details>
+  <summary>Video</summary>
+
+https://github.com/mailchimp/wordpress/assets/67687255/b53659b2-3e5d-4408-b377-8a32440b1145
+
+</details>
+
+
+---
+
