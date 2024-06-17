@@ -96,12 +96,14 @@ Upon entering the correct API key and clicking on the connect button, the WordPr
 **Expected Result:**
 1. The text entered in the "Header", "Sub-Header", and "Submit Button" fields should be saved successfully without any error messages.
 2. When viewing the Mailchimp subscription form on the frontend of the WordPress site (e.g., using a shortcode or widget), the updated text should be displayed as configured.
-3. 
+
 
 <details>
   <summary>Screenshot</summary>
 
-![image](https://github.com/mailchimp/wordpress/assets/67687255/748c2e77-58a6-4391-8a4a-b8d3a81e4a24)
+![image](https://github.com/mailchimp/wordpress/assets/67687255/ae615598-890d-49a9-acdd-cc448234964b)
+
+![image](https://github.com/mailchimp/wordpress/assets/67687255/42e8a4d4-f880-42bb-9572-0ce5dcf1deb3)
 
 </details>
  
