@@ -28,9 +28,14 @@ The plugin should be installed without any error
 3. Enter the API key
 4. Click on the connect button
 
+<details>
+  <summary>Screenshot</summary>
+
 ![image](https://github.com/mailchimp/wordpress/assets/67687255/d12491a6-6dc2-409a-b98c-2f3f4a222820)
 
 ![image](https://github.com/mailchimp/wordpress/assets/67687255/e0a7a495-8c8f-4eda-8f97-8a666a7ff958)
+
+</details>
 
 **Expected Result:**
 
