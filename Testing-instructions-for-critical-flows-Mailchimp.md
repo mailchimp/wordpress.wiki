@@ -209,4 +209,24 @@ https://github.com/mailchimp/wordpress/assets/67687255/a61ab117-0205-4ae7-9f00-e
 
 </details>
 
+---
+
+### Mailchimp setting > List Options > Use Double Opt-In (Recommended)?
+
+**Test steps:**
+
+1. Navigate to WordPress Admin Dashboard.
+2. Navigate to Settings> Mailchimp setup 
+3. Navigate to List Options > Use Double Opt-In (Recommended)?
+4. Checkmark the option to enable or disable
+5. Click on "Update subscribe form setting" 
+
+**Expected Result:**
+
+If Enabled (Double Opt-In is Recommended):
+
+1. New subscribers added through the Mailchimp integration plugin will receive an email requesting them to confirm their email address before they are officially added to the subscriber list.
+1. Verify that the confirmation email is sent promptly after a user subscribes.
+1. Upon clicking the confirmation link in the email, the subscriber's email address should be confirmed and added to the Mailchimp audience or list.
+
 
