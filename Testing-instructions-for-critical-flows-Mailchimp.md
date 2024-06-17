@@ -35,6 +35,10 @@ The plugin should be installed without any error
 
 ![image](https://github.com/mailchimp/wordpress/assets/67687255/e0a7a495-8c8f-4eda-8f97-8a666a7ff958)
 
+![image](https://github.com/mailchimp/wordpress/assets/67687255/a2cf68e3-5103-49f1-9558-c6fcf10f630b)
+
+![image](https://github.com/mailchimp/wordpress/assets/67687255/35dc6519-3c0e-4aa9-8d17-7d1603838b55)
+
 </details>
 
 **Expected Result:**
