@@ -205,3 +205,12 @@ The plugin should utilize a JavaScript-based Datepicker UI component for date in
    * JavaScript Datepicker functionality should be turned off.
    * Date input fields within the subscription form should revert to standard HTML date input controls.
    * The form should accept and process birthdate inputs where the month and day fall within the valid ranges (01-12 for month, 01-31 for day).
+
+<details>
+  <summary>Video</summary>
+
+https://github.com/mailchimp/wordpress/assets/67687255/a61ab117-0205-4ae7-9f00-e116d2cfca78
+
+</details>
+
+
