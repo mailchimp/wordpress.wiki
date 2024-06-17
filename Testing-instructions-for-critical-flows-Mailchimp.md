@@ -46,7 +46,28 @@ Upon entering the correct API key and clicking on the connect button, the WordPr
 </details>
 
 ---
+### Your Lists
 
+**Test steps:**
+
+1. Goto Wp-admin dashboard
+2. Settings > Mailchimp setup 
+3. Navigate to Your Lists
+4. Select and Update Mailchimp List:
+5. Choose the Mailchimp list that you want to connect to your form from the available options.
+
+Expected Result:
+
+1. Verify that the dropdown or selection menu displays all available Mailchimp lists associated with your Mailchimp account.
+
+<details>
+  <summary>Screenshot</summary>
+
+![image](https://github.com/mailchimp/wordpress/assets/67687255/52684cc7-c938-4629-92d1-3a1a1bb7934e)
+
+</details>
+
+---
 ### Create a Signup form using the shortcode
 
 **Test Steps:**
