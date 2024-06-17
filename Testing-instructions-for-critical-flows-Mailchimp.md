@@ -273,6 +273,7 @@ If Disabled:
 9. Click on the "Unsubscribe" button or similar action to confirm your decision to unsubscribe.
 
 **Expected Result:**
+
 If Enabled:
 
 1. Emails sent through Mailchimp should include an unsubscribe link that allows recipients to easily opt-out from future communications.
@@ -292,3 +293,25 @@ https://github.com/mailchimp/wordpress/assets/67687255/b53659b2-3e5d-4408-b377-8
 
 ---
 
+### Mailchimp setting > Merge Fields Included
+
+1. Navigate to WordPress Admin Dashboard.
+2. Navigate to Settings> Mailchimp setup 
+3. Navigate to Merge Fields Included
+4. Review the available merge fields such as address, birthdate, firstname, lastname, and phone number.
+5. For each merge field, locate the "Include?" checkbox or toggle that allows enabling or disabling the visibility of these fields in the subscription form on the frontend.
+6. Checkmark or toggle the "Include?" option for each merge field as needed to enable them for display in the subscription form.
+
+**Expected Result:**
+
+1. Each merge field (address, birthdate, firstname, lastname, phone number) should have an "Include?" option that allows enabling or disabling its visibility in the subscription form.
+
+2. Confirm that only the merge fields marked as "Included" are visible and accessible for users to fill out during the subscription process.
+
+
+<details>
+  <summary>Video</summary>
+
+https://github.com/mailchimp/wordpress/assets/67687255/bf60123d-90b0-478f-adb8-6a38364cafd3
+
+</details>
