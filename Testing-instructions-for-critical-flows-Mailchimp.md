@@ -136,7 +136,7 @@ Upon entering the correct API key and clicking on the connect button, the WordPr
 
 ---
 
-**Mailchimp setting > Custom styling**
+### Mailchimp setting > Custom styling
 
 **Test steps:**
 
@@ -160,4 +160,48 @@ https://github.com/mailchimp/wordpress/assets/67687255/e9cd150e-3f5d-4b5b-966b-5
 
 </details>
 
+---
 
+
+### Mailchimp setting > List Options
+
+### Use JavaScript Support?
+
+**Test steps:**
+
+1. Navigate to WordPress Admin Dashboard.
+2. Navigate to Settings> Mailchimp setup 
+3. Navigate to List Options > Use JavaScript Support?
+4. Checkmark the option to enable/disable
+5. Click on "Update subscribe form setting" 
+
+**Expected Result:**
+1. Ensure that JavaScript degrades for users who do not have JavaScript enabled, allowing them to still submit the form using standard HTML form submission methods.
+2. Verify that form submission and validation behaviors are consistent across different browsers and devices.
+
+Regardless of whether JavaScript support is enabled or disabled, ensure that:
+1. The subscription form continues to collect and process user input correctly.
+2. Error handling mechanisms are in place to notify users of any submission issues.
+
+---
+### Mailchimp setting > List Options
+
+### Use JavaScript Datepicker?
+
+**Test steps:**
+
+1. Navigate to WordPress Admin Dashboard.
+2. Navigate to Settings> Mailchimp setup 
+3. Navigate to List Options > Use JavaScript Datepicker?
+4. Checkmark the option to enable or disable
+5. Click on "Update subscribe form setting" 
+
+**Expected Result:**
+
+1. If Enabled Datepicker
+The plugin should utilize a JavaScript-based Datepicker UI component for date input fields within the subscription form.
+
+2. If Disable Datepicker
+   * JavaScript Datepicker functionality should be turned off.
+   * Date input fields within the subscription form should revert to standard HTML date input controls.
+   * The form should accept and process birthdate inputs where the month and day fall within the valid ranges (01-12 for month, 01-31 for day).
