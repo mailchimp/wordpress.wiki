@@ -77,3 +77,31 @@ Upon entering the correct API key and clicking on the connect button, the WordPr
 ![image](https://github.com/mailchimp/wordpress/assets/67687255/b890cb80-8f99-4221-86ce-16832a6a2490)
 
 </details>
+
+---
+
+**Mailchimp setting > Content Options**
+
+**Test steps:**
+
+1. Navigate to WordPress Admin Dashboard.
+2. Navigate to Settings> Mailchimp setup 
+3. Navigate to Content options
+4. Enter text in "Header", "Sub-Header", "Submit button" like
+ * Header: "Subscribe to our Newsletter"
+ *  Sub-Header: "Stay updated with our latest news and offers!"
+ *  Submit button: "Subscribe Now"
+5. Click on "Update subscription form setting"
+
+**Expected Result:**
+1. The text entered in the "Header", "Sub-Header", and "Submit Button" fields should be saved successfully without any error messages.
+2. When viewing the Mailchimp subscription form on the frontend of the WordPress site (e.g., using a shortcode or widget), the updated text should be displayed as configured.
+3. 
+
+<details>
+  <summary>Screenshot</summary>
+
+![image](https://github.com/mailchimp/wordpress/assets/67687255/748c2e77-58a6-4391-8a4a-b8d3a81e4a24)
+
+</details>
+ 
