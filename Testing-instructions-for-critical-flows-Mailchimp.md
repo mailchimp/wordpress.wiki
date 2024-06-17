@@ -163,9 +163,7 @@ https://github.com/mailchimp/wordpress/assets/67687255/e9cd150e-3f5d-4b5b-966b-5
 ---
 
 
-### Mailchimp setting > List Options
-
-### Use JavaScript Support?
+### Mailchimp setting > List Options > Use JavaScript Support?
 
 **Test steps:**
 
@@ -184,9 +182,7 @@ Regardless of whether JavaScript support is enabled or disabled, ensure that:
 2. Error handling mechanisms are in place to notify users of any submission issues.
 
 ---
-### Mailchimp setting > List Options
-
-### Use JavaScript Datepicker?
+### Mailchimp setting > List Options > Use JavaScript Datepicker?
 
 **Test steps:**
 
