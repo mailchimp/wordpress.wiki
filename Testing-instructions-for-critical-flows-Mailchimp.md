@@ -45,4 +45,33 @@ Upon entering the correct API key and clicking on the connect button, the WordPr
 
 </details>
 
+---
 
+### Create a Signup form using the shortcode
+
+**Test Steps:**
+
+1. Navigate to WordPress Admin Dashboard.
+1. Click on Posts or Pages from the left-hand menu.
+1. Click on Add New to create a new post or page.
+1. Click on the + icon to add a new block.
+1. In the Shortcode block, enter the following shortcode: `[mailchimpsf_form]`.
+1. Publish post/page
+1. View Published Post/Page
+
+**Expected Result:**
+
+1. The signup form rendered by the [mailchimpsf_form] shortcode should display correctly on the published post or page.
+1. The form fields (such as email, name, etc.) should be visibly laid out as configured in the Mailchimp settings.
+1. Submitting valid data into the form (such as a valid email address) should successfully add the subscriber to the configured Mailchimp audience or list.
+1. Error handling: If invalid data is entered or submission fails, appropriate error messages should be displayed as configured in the plugin.
+
+
+<details>
+  <summary>Screenshot</summary>
+
+![image](https://github.com/mailchimp/wordpress/assets/67687255/575c3c3a-036a-4567-97ee-f97d987f5355)
+
+![image](https://github.com/mailchimp/wordpress/assets/67687255/bcd58bdf-353d-426d-8698-ddeab5bb6971)
+
+</details>
