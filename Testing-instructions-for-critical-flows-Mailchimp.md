@@ -28,6 +28,10 @@ The plugin should be installed without any error
 3. Enter the API key
 4. Click on the connect button
 
+**Expected Result:**
+
+Upon entering the correct API key and clicking on the connect button, the WordPress site should establish a successful connection with Mailchimp.
+
 <details>
   <summary>Screenshot</summary>
 
@@ -41,6 +45,4 @@ The plugin should be installed without any error
 
 </details>
 
-**Expected Result:**
 
-Upon entering the correct API key and clicking on the connect button, the WordPress site should establish a successful connection with Mailchimp.
