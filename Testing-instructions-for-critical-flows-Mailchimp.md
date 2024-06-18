@@ -99,6 +99,39 @@ Expected Result:
 
 </details>
 
+
+---
+
+### Create a Signup form using the Widget
+
+**Pre-requisites**
+
+1. Install and activate Twenty Twenty-One theme
+
+**Test Steps:**
+
+1. Navigate to WordPress Admin Dashboard.
+2. Navigate to the Appearance menu > Widgets
+3. Click on + button 
+4. Seach "Mailchimp" widget
+5. Add Mailchimp widget
+
+****Expected Result:****
+
+1. The Mailchimp widget should be successfully added to the chosen widget area.
+1. The signup form should display correctly on the website frontend.
+1. Users should be able to subscribe to the mailing list by entering their details and clicking on the subscribe button.
+
+<details>
+  <summary>Screenshot</summary>
+
+![image](https://github.com/mailchimp/wordpress/assets/67687255/87f8f423-9bc4-41ad-9955-35c8b3e17391)
+
+![image](https://github.com/mailchimp/wordpress/assets/67687255/fbc4674f-9a4a-4be7-8f68-2cf439f40837)
+
+
+</details>
+
 ---
 
 ### Mailchimp setting > Content Options
