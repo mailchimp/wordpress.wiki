@@ -130,7 +130,7 @@ Expected Result:
  
 ---
 
-**Mailchimp setting > Remove Mailchimp CSS**
+### Mailchimp setting > Remove Mailchimp CSS
 
 **Test steps:**
 
