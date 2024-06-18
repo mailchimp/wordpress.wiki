@@ -101,7 +101,7 @@ Expected Result:
 
 ---
 
-**Mailchimp setting > Content Options**
+### Mailchimp setting > Content Options
 
 **Test steps:**
 
