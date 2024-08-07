@@ -24,13 +24,16 @@ The plugin should be installed without any error
 **Test Steps**
 
 1. Goto Wp-admin dashboard
-2. Settings > Mailchimp setup > Connect to Mailchimp
-3. Enter the API key
-4. Click on the connect button
+2. Settings > Mailchimp setup > Connect Account
+3. Click on the "Connect Account" button.
+4. Pop-up will open with the Mailchimp login form.
+3. Enter your credential
+4. Authorize Mailchimp for WooCommerce - click on "allow" button
+
 
 **Expected Result:**
 
-Upon entering the correct API key and clicking on the connect button, the WordPress site should establish a successful connection with Mailchimp.
+The WordPress site should establish a successful connection with Mailchimp upon entering the correct credentials.
 
 <details>
   <summary>Screenshot</summary>
@@ -39,9 +42,13 @@ Upon entering the correct API key and clicking on the connect button, the WordPr
 
 ![image](https://github.com/mailchimp/wordpress/assets/67687255/e0a7a495-8c8f-4eda-8f97-8a666a7ff958)
 
-![image](https://github.com/mailchimp/wordpress/assets/67687255/a2cf68e3-5103-49f1-9558-c6fcf10f630b)
 
-![image](https://github.com/mailchimp/wordpress/assets/67687255/35dc6519-3c0e-4aa9-8d17-7d1603838b55)
+<img width="1030" alt="image" src="https://github.com/user-attachments/assets/3816a7f6-7562-4ef3-a98d-e38afd151e20">
+
+<img width="994" alt="image" src="https://github.com/user-attachments/assets/758bb577-6aab-40a3-8f57-72b7f50064dc">
+
+<img width="933" alt="image" src="https://github.com/user-attachments/assets/b14793fd-e091-4159-8b38-8b421f47553f">
+
 
 </details>
 
