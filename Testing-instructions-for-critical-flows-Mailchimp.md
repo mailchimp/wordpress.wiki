@@ -36,9 +36,6 @@ The WordPress site should establish a successful connection with Mailchimp upon 
 <details>
   <summary>Screenshot</summary>
 
-![image](https://github.com/mailchimp/wordpress/assets/67687255/d12491a6-6dc2-409a-b98c-2f3f4a222820)
-
-![image](https://github.com/mailchimp/wordpress/assets/67687255/e0a7a495-8c8f-4eda-8f97-8a666a7ff958)
 
 
 <img width="1030" alt="image" src="https://github.com/user-attachments/assets/3816a7f6-7562-4ef3-a98d-e38afd151e20">
