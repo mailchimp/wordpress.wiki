@@ -17,9 +17,7 @@ The plugin should be installed without any error
 **Pre-requisites**
 
 1. Create an account in [Mailchimp](https://mailchimp.com/)
-2. Goto profile dropdown > Account & Billing
-3. Navigate the "Extra" Menu > Select API
-4. Create a New API key
+
 
 **Test Steps**
 
