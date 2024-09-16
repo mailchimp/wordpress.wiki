@@ -61,11 +61,20 @@ The WordPress site should establish a successful connection with Mailchimp upon 
 Expected Result:
 
 1. Verify that the dropdown or selection menu displays all available Mailchimp lists associated with your Mailchimp account.
+2. Verify that all settings remain hidden until a list is selected and saved from the dropdown.
+3. Verify on the front end that no form is visible until a list is selected and saved from the dropdown in the settings.
+4. Select any list from the dropdown and save the settings.
+5. Verify that the form on the front end appears and functions without any issues.
 
 <details>
   <summary>Screenshot</summary>
 
 ![image](https://github.com/mailchimp/wordpress/assets/67687255/52684cc7-c938-4629-92d1-3a1a1bb7934e)
+
+
+https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
+
+
 
 </details>
 
