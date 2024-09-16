@@ -58,7 +58,7 @@ The WordPress site should establish a successful connection with Mailchimp upon 
 4. Select and Update Mailchimp List:
 5. Choose the Mailchimp list that you want to connect to your form from the available options.
 
-Expected Result:
+**Expected Result:**
 
 1. Verify that the dropdown or selection menu displays all available Mailchimp lists associated with your Mailchimp account.
 2. Verify that all settings remain hidden until a list is selected and saved from the dropdown.
