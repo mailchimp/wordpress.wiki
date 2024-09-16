@@ -14,35 +14,36 @@ The plugin should be installed without any error
 
 ### Mailchimp setup
 
+### Log in
+
 **Pre-requisites**
 
-1. Create an account in [Mailchimp](https://mailchimp.com/)
-
+Create an account in [Mailchimp](https://mailchimp.com/)
 
 **Test Steps**
 
-1. Goto Wp-admin dashboard
-2. Settings > Mailchimp setup > Connect Account
-3. Click on the "Connect Account" button.
-4. Pop-up will open with the Mailchimp login form.
-3. Enter your credential
-4. Authorize Mailchimp for WooCommerce - click on "allow" button
+1. Go to the Mailchimp extension menu.
+2. Click on the **Login** button.
+3. A new popup window will open.
+4. Enter your valid Mailchimp credentials.
+5. Authorize the **Mailchimp List Subscribe Form**.
+6. The popup will close automatically and redirect back to the site.
+7. On the right-hand side, verify that the logged-in email ID and a **Logout** button are displayed.
 
 
 **Expected Result:**
 
-The WordPress site should establish a successful connection with Mailchimp upon entering the correct credentials.
+1. The WordPress site should establish a successful connection with Mailchimp upon entering the correct credentials.
+2. A Logout button should also be visible next to the logged-in email.
+3. The Mailchimp form lists should appear in the dropdown menu for selection.
 
 <details>
-  <summary>Screenshot</summary>
+  <summary>Video</summary>
 
 
 
-<img width="1030" alt="image" src="https://github.com/user-attachments/assets/3816a7f6-7562-4ef3-a98d-e38afd151e20">
+https://github.com/user-attachments/assets/d2832b15-9142-45e8-b878-22c20a37663a
 
-<img width="994" alt="image" src="https://github.com/user-attachments/assets/758bb577-6aab-40a3-8f57-72b7f50064dc">
-
-<img width="933" alt="image" src="https://github.com/user-attachments/assets/b14793fd-e091-4159-8b38-8b421f47553f">
 
 
 </details>
