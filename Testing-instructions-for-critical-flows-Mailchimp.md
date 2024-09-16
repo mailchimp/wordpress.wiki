@@ -40,15 +40,44 @@ Create an account in [Mailchimp](https://mailchimp.com/)
 <details>
   <summary>Video</summary>
 
-
-
 https://github.com/user-attachments/assets/d2832b15-9142-45e8-b878-22c20a37663a
 
+</details>
 
+
+### Registration
+
+**Test Steps**
+
+1. Navigate to the website and click "Create an Account."
+2. Enter profile and business details, then click "Activate Account."
+3. Check the email inbox and confirm the account by clicking "Confirm Mail."
+4. Set a password and return to the login page.
+5. Log in with your email and password.
+6. Select a Mailchimp plan after logging in.
+7. Return to the website and verify automatic login.
+8. Check the subscription list dropdown and select a list from the available options.
+
+**Expected Results**
+
+1. The account creation form should be displayed with all fields visible and functional.
+2. A confirmation email should be sent immediately after clicking "Activate Account."
+3. The email confirmation should successfully activate the account.
+4. Password setup should be successful, and the user should be redirected to the login page.
+5. The user should be able to log in with the email and password without errors.
+6. The user should be prompted to select a Mailchimp plan and proceed without issues.
+7. After logging in, the subscription list dropdown should display all available Mailchimp lists.
+8. The user should be able to select a list from the dropdown without issues.
+
+<details>
+  <summary>Video_Registraion flow</summary>
+
+https://github.com/user-attachments/assets/e67c372f-9ff4-4a03-87c0-2b113d156376
 
 </details>
 
 ---
+
 ### Your Lists
 
 **Test steps:**
