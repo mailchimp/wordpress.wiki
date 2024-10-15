@@ -413,3 +413,27 @@ https://github.com/mailchimp/wordpress/assets/67687255/bf60123d-90b0-478f-adb8-6
 
 ---
 
+### Ensure settings persist between logging out and logging back in
+
+**Test Steps:**
+
+1. Log in with the first Mailchimp account.
+1. Navigate to the Mailchimp settings page.
+1. Save the settings (including selecting a list).
+1. Log out of the account.
+1. Log in again with the same account.
+1. Verify that the previously saved settings and the selected list are still displayed as they were.
+1. Log out again.
+1. Log in with a different Mailchimp account.
+1. Check that the list is not selected in the Mailchimp settings.
+1. Verify that the signup form on the front end does not render until the list is selected and saved in the settings for this account.
+
+**Expected Result:**
+
+1. Settings and list selection remain persistent between logging out and logging back in with the same account.
+1. The signup form is not displayed on the front end unless a list is selected and saved in the settings.
+
+
+---
+
+
