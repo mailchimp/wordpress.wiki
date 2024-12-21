@@ -233,7 +233,7 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 
 ---
 
-### Mailchimp setting > Custom styling
+### ✅❌ Mailchimp setting > Custom styling
 
 **Test steps:**
 
@@ -245,10 +245,11 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 
 **Expected Result:**
 
-1. Able to customize various aspects of the Mailchimp subscription form, such as border styles (width, color), background colors, and text color.
-2. Verify that changes made to these styling options are applied consistently across all the Mailchimp subscription forms.
-3. Custom styling should not interfere with the functionality of the subscription form.
-4. If there are any predefined default styles from Mailchimp, they should be overridden by the custom styles set through this setting.
+1. ✅ Able to customize various aspects of the Mailchimp subscription form, such as border styles (width, color), background colors, and text color.
+2. ✅ Verify that changes made to these styling options are applied consistently across all the Mailchimp subscription forms.
+3. ❌ Custom styling should not interfere with the functionality of the subscription form.
+**NOTE: could submit form as a test, related to other missing assertions**
+4. ✅ If there are any predefined default styles from Mailchimp, they should be overridden by the custom styles set through this setting.
 
 <details>
   <summary>Video</summary>
