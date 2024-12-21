@@ -111,7 +111,7 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 </details>
 
 ---
-### Create a Signup form using the shortcode
+### ❌ Create a Signup form using the shortcode
 
 **Test Steps:**
 
@@ -125,10 +125,10 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 
 **Expected Result:**
 
-1. The signup form rendered by the [mailchimpsf_form] shortcode should display correctly on the published post or page.
-1. The form fields (such as email, name, etc.) should be visibly laid out as configured in the Mailchimp settings.
-1. Submitting valid data into the form (such as a valid email address) should successfully add the subscriber to the configured Mailchimp audience or list.
-1. Error handling: If invalid data is entered or submission fails, appropriate error messages should be displayed as configured in the plugin.
+1. ✅ The signup form rendered by the [mailchimpsf_form] shortcode should display correctly on the published post or page.
+1. ✅❌ The form fields (such as email, name, etc.) should be visibly laid out as configured in the Mailchimp settings. - **NOTE: Settings configuration is not consulted**
+1. ❌ Submitting valid data into the form (such as a valid email address) should successfully add the subscriber to the configured Mailchimp audience or list.
+1. ✅ Error handling: If invalid data is entered or submission fails, appropriate error messages should be displayed as configured in the plugin. - **NOTE: Only email validation is tested, but that's probably within the scope**
 
 
 <details>
@@ -145,7 +145,7 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 
 ---
 
-### Create a Signup form using the Widget
+### ❌ Create a Signup form using the Widget
 
 **Pre-requisites**
 
@@ -161,9 +161,9 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 
 ****Expected Result:****
 
-1. The Mailchimp widget should be successfully added to the chosen widget area.
-1. The signup form should display correctly on the website frontend.
-1. Users should be able to subscribe to the mailing list by entering their details and clicking on the subscribe button.
+1. ✅ The Mailchimp widget should be successfully added to the chosen widget area.
+1. ✅ The signup form should display correctly on the website frontend.
+1. ❌ Users should be able to subscribe to the mailing list by entering their details and clicking on the subscribe button.
 
 <details>
   <summary>Screenshot</summary>
@@ -177,7 +177,7 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 
 ---
 
-### Mailchimp setting > Content Options
+### ✅ Mailchimp setting > Content Options
 
 **Test steps:**
 
@@ -191,8 +191,8 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 5. Click on "Update subscription form setting"
 
 **Expected Result:**
-1. The text entered in the "Header", "Sub-Header", and "Submit Button" fields should be saved successfully without any error messages.
-2. When viewing the Mailchimp subscription form on the frontend of the WordPress site (e.g., using a shortcode or widget), the updated text should be displayed as configured.
+1. ✅ The text entered in the "Header", "Sub-Header", and "Submit Button" fields should be saved successfully without any error messages.
+2. ✅ When viewing the Mailchimp subscription form on the frontend of the WordPress site (e.g., using a shortcode or widget), the updated text should be displayed as configured.
 
 
 <details>
@@ -206,7 +206,7 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
  
 ---
 
-### Mailchimp setting > Remove Mailchimp CSS
+### ✅ Mailchimp setting > Remove Mailchimp CSS
 
 **Test steps:**
 
@@ -218,8 +218,8 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 
 **Expected Result:**
 
-1. Upon checking the "Remove Mailchimp CSS" option and updating the settings, all Mailchimp-provided CSS styles should be disabled or removed from the subscription form.
-2. Verify that the subscription form now uses default styles provided by your WordPress theme or any custom styles applied separately.
+1. ✅ Upon checking the "Remove Mailchimp CSS" option and updating the settings, all Mailchimp-provided CSS styles should be disabled or removed from the subscription form.
+2. ✅ Verify that the subscription form now uses default styles provided by your WordPress theme or any custom styles applied separately.
 
 
 <details>
