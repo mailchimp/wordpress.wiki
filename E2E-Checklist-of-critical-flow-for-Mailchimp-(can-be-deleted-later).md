@@ -261,7 +261,7 @@ https://github.com/mailchimp/wordpress/assets/67687255/e9cd150e-3f5d-4b5b-966b-5
 ---
 
 
-### Mailchimp setting > List Options > Use JavaScript Support?
+### **(Not started)** ❌ Mailchimp setting > List Options > Use JavaScript Support?
 
 **Test steps:**
 
@@ -280,7 +280,7 @@ Regardless of whether JavaScript support is enabled or disabled, ensure that:
 2. Error handling mechanisms are in place to notify users of any submission issues.
 
 ---
-### Mailchimp setting > List Options > Use JavaScript Datepicker?
+### ✅ Mailchimp setting > List Options > Use JavaScript Datepicker?
 
 **Test steps:**
 
@@ -292,10 +292,10 @@ Regardless of whether JavaScript support is enabled or disabled, ensure that:
 
 **Expected Result:**
 
-1. If Enabled Datepicker
+1. ✅ If Enabled Datepicker
 The plugin should utilize a JavaScript-based Datepicker UI component for date input fields within the subscription form.
 
-2. If Disable Datepicker
+2. ✅ If Disable Datepicker
    * JavaScript Datepicker functionality should be turned off.
    * Date input fields within the subscription form should revert to standard HTML date input controls.
    * The form should accept and process birthdate inputs where the month and day fall within the valid ranges (01-12 for month, 01-31 for day).
@@ -309,7 +309,7 @@ https://github.com/mailchimp/wordpress/assets/67687255/a61ab117-0205-4ae7-9f00-e
 
 ---
 
-### Mailchimp setting > List Options > Use Double Opt-In (Recommended)?
+### **(Not started)** ❌ Mailchimp setting > List Options > Use Double Opt-In (Recommended)?
 
 **Test steps:**
 
@@ -334,7 +334,7 @@ If Disabled:
 
 ---
 
-### Mailchimp setting > List Options > Update existing subscribers?
+### **(Not started)** ❌ Mailchimp setting > List Options > Update existing subscribers?
 
 **Test steps:**
 
@@ -356,7 +356,7 @@ If Disabled:
 
 ---
 
-### Mailchimp setting > List Options > Include Unsubscribe link?
+### **(Not started)** ❌ Mailchimp setting > List Options > Include Unsubscribe link?
 
 **Test steps:**
 
@@ -391,7 +391,7 @@ https://github.com/mailchimp/wordpress/assets/67687255/b53659b2-3e5d-4408-b377-8
 
 ---
 
-### Mailchimp setting > Merge Fields Included
+### ✅ Mailchimp setting > Merge Fields Included
 
 1. Navigate to WordPress Admin Dashboard.
 2. Navigate to Settings> Mailchimp setup 
@@ -402,9 +402,9 @@ https://github.com/mailchimp/wordpress/assets/67687255/b53659b2-3e5d-4408-b377-8
 
 **Expected Result:**
 
-1. Each merge field (address, birthdate, firstname, lastname, phone number) should have an "Include?" option that allows enabling or disabling its visibility in the subscription form.
+1. ✅ Each merge field (address, birthdate, firstname, lastname, phone number) should have an "Include?" option that allows enabling or disabling its visibility in the subscription form.
 
-2. Confirm that only the merge fields marked as "Included" are visible and accessible for users to fill out during the subscription process.
+2. ✅ Confirm that only the merge fields marked as "Included" are visible and accessible for users to fill out during the subscription process.
 
 
 <details>
