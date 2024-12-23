@@ -328,6 +328,7 @@ If Enabled (Double Opt-In is Recommended):
 1. ‼️ **(We would need an email we can check to verify this)** New subscribers added through the Mailchimp integration plugin will receive an email requesting them to confirm their email address before they are officially added to the subscriber list.
 1. ‼️ **(We would need an email we can check to verify this)** Verify that the confirmation email is sent promptly after a user subscribes.
 1. ‼️ **(We would need an email we can check to verify this)** Upon clicking the confirmation link in the email, the subscriber's email address should be confirmed and added to the Mailchimp audience or list.
+1. **NOTE: There's a bug that will redirect a user to a 404 page when clicking the back link after a successful double optin subscribe**
 
 
 If Disabled:
@@ -379,6 +380,7 @@ If Enabled:
 1. ‼️ **(We would need an email we can check to verify this)** - Emails sent through Mailchimp should include an unsubscribe link that allows recipients to easily opt-out from future communications.
 2. After entering the email address and clicking "Unsubscribe," Mailchimp should process the request and confirm the successful unsubscribe action.
 2B. Emails not on the unsubscribe list should not be unsubscribed
+2C. **NOTE: There's a bug that will redirect a user to a 404 page when clicking the back link**
 3. ‼️ **(We need a way to check the Mailchimp account to verify the contact)** - Upon searching for the email address in the Mailchimp audience or list, the status should reflect as "Unsubscribed".
 
 If Disabled:
