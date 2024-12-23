@@ -142,14 +142,6 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 
 </details>
 
-
----
-### ❌ FE form validation failures display appropriate error message
-1. Comprehensive test for all field validation options
-1. All fields submit correctly to Mailchimp when filled out
-1. All fields not filled out do not submit
----
-
 ### ‼️ Create a Signup form using the Widget
 
 **Pre-requisites**
@@ -285,6 +277,7 @@ https://github.com/mailchimp/wordpress/assets/67687255/e9cd150e-3f5d-4b5b-966b-5
 Regardless of whether JavaScript support is enabled or disabled, ensure that:
 1. ‼️ **(Blocked until we can control a Mailchimp testing account to populate options needed for validation testing)** - The subscription form continues to collect and process user input correctly.
 2. ‼️ **(Blocked until we can control a Mailchimp testing account to populate options needed for validation testing)** - Error handling mechanisms are in place to notify users of any submission issues.
+**(NOTE: No validation present for first name, last name, birthday, or company)**
 
 ---
 ### ✅ Mailchimp setting > List Options > Use JavaScript Datepicker?
@@ -316,7 +309,7 @@ https://github.com/mailchimp/wordpress/assets/67687255/a61ab117-0205-4ae7-9f00-e
 
 ---
 
-### **(Not started)** ❌ Mailchimp setting > List Options > Use Double Opt-In (Recommended)?
+### ‼️ Mailchimp setting > List Options > Use Double Opt-In (Recommended)?
 
 **Test steps:**
 
@@ -330,9 +323,9 @@ https://github.com/mailchimp/wordpress/assets/67687255/a61ab117-0205-4ae7-9f00-e
 
 If Enabled (Double Opt-In is Recommended):
 
-1. New subscribers added through the Mailchimp integration plugin will receive an email requesting them to confirm their email address before they are officially added to the subscriber list.
-1. Verify that the confirmation email is sent promptly after a user subscribes.
-1. Upon clicking the confirmation link in the email, the subscriber's email address should be confirmed and added to the Mailchimp audience or list.
+1. ‼️ **(We would need an email we can check to verify this)** New subscribers added through the Mailchimp integration plugin will receive an email requesting them to confirm their email address before they are officially added to the subscriber list.
+1. ‼️ **(We would need an email we can check to verify this)** Verify that the confirmation email is sent promptly after a user subscribes.
+1. ‼️ **(We would need an email we can check to verify this)** Upon clicking the confirmation link in the email, the subscriber's email address should be confirmed and added to the Mailchimp audience or list.
 
 
 If Disabled:
@@ -341,7 +334,7 @@ If Disabled:
 
 ---
 
-### **(Not started)** ❌ Mailchimp setting > List Options > Update existing subscribers?
+### **(Not started)** ‼️ Mailchimp setting > List Options > Update existing subscribers?
 
 **Test steps:**
 
@@ -354,12 +347,12 @@ If Disabled:
 **Expected Result:**
 If Enabled:
 
-1. Existing subscriber records in the Mailchimp audience or list should be updated with the new information.
-2. Verify that existing subscriber data is updated accurately without creating duplicate records.
+1. ‼️ **(We need a way to check the Mailchimp account to verify the contact)** - Existing subscriber records in the Mailchimp audience or list should be updated with the new information.
+2. ‼️ **(We need a way to check the Mailchimp account to verify the contact)** - Verify that existing subscriber data is updated accurately without creating duplicate records.
 
 If Disabled:
 
-2. New data submitted via the plugin should not update existing subscriber records in the Mailchimp audience or list.
+2. ‼️ **(We need a way to check the Mailchimp account to verify the contact)** - New data submitted via the plugin should not update existing subscriber records in the Mailchimp audience or list.
 
 ---
 
@@ -381,9 +374,10 @@ If Disabled:
 
 If Enabled:
 
-1. Emails sent through Mailchimp should include an unsubscribe link that allows recipients to easily opt-out from future communications.
+1. ‼️ **(We would need an email we can check to verify this)** - Emails sent through Mailchimp should include an unsubscribe link that allows recipients to easily opt-out from future communications.
 2. After entering the email address and clicking "Unsubscribe," Mailchimp should process the request and confirm the successful unsubscribe action.
-3. Upon searching for the email address in the Mailchimp audience or list, the status should reflect as "Unsubscribed".
+2B. Emails not on the unsubscribe list should not be unsubscribed
+3. ‼️ **(We need a way to check the Mailchimp account to verify the contact)** - Upon searching for the email address in the Mailchimp audience or list, the status should reflect as "Unsubscribed".
 
 If Disabled:
 1. The "unsubscribe from list" link should disappear.
