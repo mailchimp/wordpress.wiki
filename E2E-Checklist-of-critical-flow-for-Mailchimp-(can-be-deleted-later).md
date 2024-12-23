@@ -126,8 +126,8 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 **Expected Result:**
 
 1. ✅ The signup form rendered by the [mailchimpsf_form] shortcode should display correctly on the published post or page.
-1. ✅❌ The form fields (such as email, name, etc.) should be visibly laid out as configured in the Mailchimp settings. - **NOTE: Settings configuration is not consulted**
-1. ❌ Submitting valid data into the form (such as a valid email address) should successfully add the subscriber to the configured Mailchimp audience or list.
+1. ✅ The form fields (such as email, name, etc.) should be visibly laid out as configured in the Mailchimp settings.
+1. ❌ **(Blocked by not being able to clear Mailchimp contacts)** - Submitting valid data into the form (such as a valid email address) should successfully add the subscriber to the configured Mailchimp audience or list.
 1. ✅ Error handling: If invalid data is entered or submission fails, appropriate error messages should be displayed as configured in the plugin. - **NOTE: Only email validation is tested, but that's probably within the scope**
 
 
@@ -143,6 +143,11 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 </details>
 
 
+---
+### ❌ FE form validation failures display appropriate error message
+1. Comprehensive test for all field validation options
+1. All fields submit correctly to Mailchimp when filled out
+1. All fields not filled out do not submit
 ---
 
 ### ❌ Create a Signup form using the Widget
@@ -163,7 +168,7 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 
 1. ✅ The Mailchimp widget should be successfully added to the chosen widget area.
 1. ✅ The signup form should display correctly on the website frontend.
-1. ❌ Users should be able to subscribe to the mailing list by entering their details and clicking on the subscribe button.
+1. ❌ **(Blocked by not being able to clear Mailchimp contacts)** - Users should be able to subscribe to the mailing list by entering their details and clicking on the subscribe button.
 
 <details>
   <summary>Screenshot</summary>
@@ -247,8 +252,7 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 
 1. ✅ Able to customize various aspects of the Mailchimp subscription form, such as border styles (width, color), background colors, and text color.
 2. ✅ Verify that changes made to these styling options are applied consistently across all the Mailchimp subscription forms.
-3. ❌ Custom styling should not interfere with the functionality of the subscription form.
-**NOTE: could submit form as a test, related to other missing assertions**
+3. ✅ Custom styling should not interfere with the functionality of the subscription form.
 4. ✅ If there are any predefined default styles from Mailchimp, they should be overridden by the custom styles set through this setting.
 
 <details>
