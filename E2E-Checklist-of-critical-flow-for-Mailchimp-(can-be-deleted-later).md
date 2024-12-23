@@ -238,7 +238,7 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 
 ---
 
-### ✅❌ Mailchimp setting > Custom styling
+### ✅ Mailchimp setting > Custom styling
 
 **Test steps:**
 
