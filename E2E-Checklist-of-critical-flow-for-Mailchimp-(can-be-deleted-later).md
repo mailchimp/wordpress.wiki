@@ -80,7 +80,7 @@ https://github.com/user-attachments/assets/e67c372f-9ff4-4a03-87c0-2b113d156376
 
 ---
 
-### ❌ Your Lists
+### ‼️ Your Lists
 
 **Test steps:**
 
@@ -111,7 +111,7 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 </details>
 
 ---
-### ❌ Create a Signup form using the shortcode
+### ‼️ Create a Signup form using the shortcode
 
 **Test Steps:**
 
@@ -127,7 +127,7 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 
 1. ✅ The signup form rendered by the [mailchimpsf_form] shortcode should display correctly on the published post or page.
 1. ✅ The form fields (such as email, name, etc.) should be visibly laid out as configured in the Mailchimp settings.
-1. ❌ **(Blocked by not being able to clear Mailchimp contacts)** - Submitting valid data into the form (such as a valid email address) should successfully add the subscriber to the configured Mailchimp audience or list.
+1. ‼️ **(Blocked by not being able to clear Mailchimp contacts)** - Submitting valid data into the form (such as a valid email address) should successfully add the subscriber to the configured Mailchimp audience or list.
 1. ✅ Error handling: If invalid data is entered or submission fails, appropriate error messages should be displayed as configured in the plugin. - **NOTE: Only email validation is tested, but that's probably within the scope**
 
 
@@ -150,7 +150,7 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 1. All fields not filled out do not submit
 ---
 
-### ❌ Create a Signup form using the Widget
+### ‼️ Create a Signup form using the Widget
 
 **Pre-requisites**
 
@@ -168,7 +168,7 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 
 1. ✅ The Mailchimp widget should be successfully added to the chosen widget area.
 1. ✅ The signup form should display correctly on the website frontend.
-1. ❌ **(Blocked by not being able to clear Mailchimp contacts)** - Users should be able to subscribe to the mailing list by entering their details and clicking on the subscribe button.
+1. ‼️ **(Blocked by not being able to clear Mailchimp contacts)** - Users should be able to subscribe to the mailing list by entering their details and clicking on the subscribe button.
 
 <details>
   <summary>Screenshot</summary>
@@ -265,7 +265,10 @@ https://github.com/mailchimp/wordpress/assets/67687255/e9cd150e-3f5d-4b5b-966b-5
 ---
 
 
-### **(Not started)** ❌ Mailchimp setting > List Options > Use JavaScript Support?
+### **(Idea)** Ensure default settings options are as expected
+
+
+### **(Not started)** ‼️ Mailchimp setting > List Options > Use JavaScript Support?
 
 **Test steps:**
 
@@ -276,12 +279,12 @@ https://github.com/mailchimp/wordpress/assets/67687255/e9cd150e-3f5d-4b5b-966b-5
 5. Click on "Update subscribe form setting" 
 
 **Expected Result:**
-1. Ensure that JavaScript degrades for users who do not have JavaScript enabled, allowing them to still submit the form using standard HTML form submission methods.
-2. Verify that form submission and validation behaviors are consistent across different browsers and devices.
+1. ✅ Ensure that JavaScript degrades for users who do not have JavaScript enabled, allowing them to still submit the form using standard HTML form submission methods.
+2. ‼️ **(We can run Cypress in different browsers, but not on different devices)** Verify that form submission and validation behaviors are consistent across different browsers and devices.
 
 Regardless of whether JavaScript support is enabled or disabled, ensure that:
-1. The subscription form continues to collect and process user input correctly.
-2. Error handling mechanisms are in place to notify users of any submission issues.
+1. ‼️ **(Blocked until we can control a Mailchimp testing account to populate options needed for validation testing)** - The subscription form continues to collect and process user input correctly.
+2. ‼️ **(Blocked until we can control a Mailchimp testing account to populate options needed for validation testing)** - Error handling mechanisms are in place to notify users of any submission issues.
 
 ---
 ### ✅ Mailchimp setting > List Options > Use JavaScript Datepicker?
