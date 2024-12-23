@@ -262,7 +262,7 @@ https://github.com/mailchimp/wordpress/assets/67687255/e9cd150e-3f5d-4b5b-966b-5
 ### **(Idea)** Ensure default settings options are as expected
 
 
-### **(Not started)** ‼️ Mailchimp setting > List Options > Use JavaScript Support?
+### ‼️ Mailchimp setting > List Options > Use JavaScript Support?
 
 **Test steps:**
 
