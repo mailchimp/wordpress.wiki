@@ -1,3 +1,5 @@
+**THIS IS A DUPLICATE PAGE USED TO VERIFY ALL EXPECTATIONS OF THE TESTING PLAN ARE MET WITH AUTOMATED TESTING**
+
 ### ✅ Can activate the plugin without any error
 
 The plugin should be installed and activated without any error or trouble.
@@ -334,7 +336,7 @@ If Disabled:
 
 ---
 
-### **(Not started)** ‼️ Mailchimp setting > List Options > Update existing subscribers?
+### ‼️ Mailchimp setting > List Options > Update existing subscribers?
 
 **Test steps:**
 
@@ -356,7 +358,7 @@ If Disabled:
 
 ---
 
-### **(Not started)** ❌ Mailchimp setting > List Options > Include Unsubscribe link?
+### ❌ Mailchimp setting > List Options > Include Unsubscribe link?
 
 **Test steps:**
 
