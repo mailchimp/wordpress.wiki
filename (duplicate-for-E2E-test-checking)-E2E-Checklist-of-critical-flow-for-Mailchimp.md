@@ -49,7 +49,7 @@ https://github.com/user-attachments/assets/d2832b15-9142-45e8-b878-22c20a37663a
 </details>
 
 
-### ❌ Registration
+### ‼️ Registration
 
 **Test Steps**
 
@@ -65,13 +65,13 @@ https://github.com/user-attachments/assets/d2832b15-9142-45e8-b878-22c20a37663a
 **Expected Results**
 
 1. The account creation form should be displayed with all fields visible and functional.
-2. A confirmation email should be sent immediately after clicking "Activate Account."
-3. The email confirmation should successfully activate the account.
-4. Password setup should be successful, and the user should be redirected to the login page.
-5. The user should be able to log in with the email and password without errors.
-6. The user should be prompted to select a Mailchimp plan and proceed without issues.
-7. After logging in, the subscription list dropdown should display all available Mailchimp lists.
-8. The user should be able to select a list from the dropdown without issues.
+2. ‼️ **(We would need an email we can check to verify this)** - A confirmation email should be sent immediately after clicking "Activate Account."
+3. ‼️ **(We would need an email we can check to verify this)** - The email confirmation should successfully activate the account.
+4. ‼️ **(We would need an email we can check to verify this)** - Password setup should be successful, and the user should be redirected to the login page.
+5. ‼️ **(We would need an email we can check to verify this)** - The user should be able to log in with the email and password without errors.
+6. ‼️ **(We would need an email we can check to verify this)** - The user should be prompted to select a Mailchimp plan and proceed without issues.
+7. ‼️ **(We would need an email we can check to verify this)** - After logging in, the subscription list dropdown should display all available Mailchimp lists.
+8. ‼️ **(We would need an email we can check to verify this)** - The user should be able to select a list from the dropdown without issues.
 
 <details>
   <summary>Video_Registraion flow</summary>
