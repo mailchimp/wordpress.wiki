@@ -92,9 +92,9 @@ https://github.com/user-attachments/assets/e67c372f-9ff4-4a03-87c0-2b113d156376
 
 **Expected Result:**
 
-1. ❌ **(test does not verify ALL available lists)** - Verify that the dropdown or selection menu displays all available Mailchimp lists associated with your Mailchimp account.
-2. ❌ Verify that all settings remain hidden until a list is selected and saved from the dropdown.
-3. ❌ Verify on the front end that no form is visible until a list is selected and saved from the dropdown in the settings.
+1. ‼️ **Can't test this because once a dropdown is selected we can't unselect it** - **(test does not verify ALL available lists)** - Verify that the dropdown or selection menu displays all available Mailchimp lists associated with your Mailchimp account.
+2. ‼️ **Can't test this because once a dropdown is selected we can't unselect it** Verify that all settings remain hidden until a list is selected and saved from the dropdown.
+3. ‼️ **Can't test this because once a dropdown is selected we can't unselect it** Verify on the front end that no form is visible until a list is selected and saved from the dropdown in the settings.
 4. ✅ Select any list from the dropdown and save the settings.
 5. ✅ Verify that the form on the front end appears and functions without any issues.
 
