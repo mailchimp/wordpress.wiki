@@ -359,7 +359,7 @@ If Disabled:
 
 ---
 
-### ❌ Mailchimp setting > List Options > Include Unsubscribe link?
+### ‼️ Mailchimp setting > List Options > Include Unsubscribe link?
 
 **Test steps:**
 
