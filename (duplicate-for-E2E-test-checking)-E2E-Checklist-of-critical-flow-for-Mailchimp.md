@@ -94,9 +94,9 @@ https://github.com/user-attachments/assets/e67c372f-9ff4-4a03-87c0-2b113d156376
 
 **Expected Result:**
 
-1. ‼️ **Can't test this because once a dropdown is selected we can't unselect it** - **(test does not verify ALL available lists)** - Verify that the dropdown or selection menu displays all available Mailchimp lists associated with your Mailchimp account.
-2. ‼️ **Can't test this because once a dropdown is selected we can't unselect it** Verify that all settings remain hidden until a list is selected and saved from the dropdown.
-3. ‼️ **Can't test this because once a dropdown is selected we can't unselect it** Verify on the front end that no form is visible until a list is selected and saved from the dropdown in the settings.
+1. ‼️ **BLOCKED: Need to get all available lists from a Mailchimp user's account** - **(test does not verify ALL available lists)** - Verify that the dropdown or selection menu displays all available Mailchimp lists associated with your Mailchimp account.
+2. ‼️ **BLOCKED: Need a second Mailchimp seeded user that's never selected a list to finish the test** Verify that all settings remain hidden until a list is selected and saved from the dropdown.
+3. ‼️ **BLOCKED: Main test complete, but need a second Mailchimp seeded user that's never selected a list to finish the test** Verify on the front end that no form is visible until a list is selected and saved from the dropdown in the settings.
 4. ✅ Select any list from the dropdown and save the settings.
 5. ✅ Verify that the form on the front end appears and functions without any issues.
 
@@ -439,7 +439,7 @@ https://github.com/mailchimp/wordpress/assets/67687255/bf60123d-90b0-478f-adb8-6
 **Expected Result:**
 
 1. ‼️ **(BLOCKED: Main test complete, but need a second Mailchimp seeded user to finish the test)** Settings and list selection remain persistent between logging out and logging back in with the same account.
-1. ‼️ **(BLOCKED: Main test complete, but need a second Mailchimp seeded user to finish the test)** The signup form is not displayed on the front end unless a list is selected and saved in the settings.
+1. ‼️ **(BLOCKED: Main test complete, but need a second Mailchimp seeded user to finish the test)** The signup form is not displayed on the front end unless a list is selected and saved in the settings. **NOTE: this test is duplicated in the "Your Lists" section)**
 
 
 ---
