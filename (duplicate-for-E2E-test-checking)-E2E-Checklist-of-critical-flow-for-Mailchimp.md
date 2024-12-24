@@ -380,7 +380,7 @@ If Enabled:
 1. ‼️ **(We would need an email we can check to verify this)** - Emails sent through Mailchimp should include an unsubscribe link that allows recipients to easily opt-out from future communications.
 1. ✅ A: After entering the email address and clicking "Unsubscribe," Mailchimp should process the request and confirm the successful unsubscribe action.
 1. ✅ B: Emails that were never subscribed to the list should not be able to unsubscribe
-1. ‼️ C: **NOTE: There's a bug that will redirect a user to a 404 page when clicking the back link. Can't write test for this until it's fixed.**
+1. ‼️ C: **NOTE: There's a [bug](https://github.com/mailchimp/wordpress/issues/91) that will redirect a user to a 404 page when clicking the back link. Can't write test for this until it's fixed.**
 1. ‼️ **(We need a way to check the Mailchimp account to verify the contact)** - Upon searching for the email address in the Mailchimp audience or list, the status should reflect as "Unsubscribed".
 
 If Disabled:
