@@ -421,7 +421,7 @@ https://github.com/mailchimp/wordpress/assets/67687255/bf60123d-90b0-478f-adb8-6
 
 ---
 
-### ❌ Ensure settings persist between logging out and logging back in
+### ‼️ Ensure settings persist between logging out and logging back in
 
 **Test Steps:**
 
@@ -438,8 +438,8 @@ https://github.com/mailchimp/wordpress/assets/67687255/bf60123d-90b0-478f-adb8-6
 
 **Expected Result:**
 
-1. ❌ Settings and list selection remain persistent between logging out and logging back in with the same account.
-1. ❌ **(This seems like a separate test)** The signup form is not displayed on the front end unless a list is selected and saved in the settings.
+1. ‼️ **(BLOCKED: Main test complete, but need a second Mailchimp seeded user to finish the test)** Settings and list selection remain persistent between logging out and logging back in with the same account.
+1. ‼️ **(BLOCKED: Main test complete, but need a second Mailchimp seeded user to finish the test)** The signup form is not displayed on the front end unless a list is selected and saved in the settings.
 
 
 ---
