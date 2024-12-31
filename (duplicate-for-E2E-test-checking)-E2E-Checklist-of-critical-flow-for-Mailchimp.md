@@ -94,7 +94,8 @@ https://github.com/user-attachments/assets/e67c372f-9ff4-4a03-87c0-2b113d156376
 
 **Expected Result:**
 
-1. ‼️ **BLOCKED: Need to get all available lists from a Mailchimp user's account** - **(test does not verify ALL available lists)** - Verify that the dropdown or selection menu displays all available Mailchimp lists associated with your Mailchimp account.
+1. ✅ Verify that the dropdown or selection menu displays all available Mailchimp lists associated with your Mailchimp account.
+<br/>🚀 **Fixed with Mailchimp API client ~~- Need to get all available lists from a Mailchimp user's account~~**
 2. ‼️ **BLOCKED: Need a second Mailchimp seeded user that's never selected a list to finish the test** Verify that all settings remain hidden until a list is selected and saved from the dropdown.
 3. ‼️ **BLOCKED: Main test complete, but need a second Mailchimp seeded user that's never selected a list to finish the test** Verify on the front end that no form is visible until a list is selected and saved from the dropdown in the settings.
 4. ✅ Select any list from the dropdown and save the settings.
