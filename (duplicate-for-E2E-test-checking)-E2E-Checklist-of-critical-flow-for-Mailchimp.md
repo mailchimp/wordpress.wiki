@@ -82,7 +82,7 @@ https://github.com/user-attachments/assets/e67c372f-9ff4-4a03-87c0-2b113d156376
 
 ---
 
-### ‼️ Your Lists
+### ✅ Your Lists
 
 **Test steps:**
 
@@ -96,8 +96,10 @@ https://github.com/user-attachments/assets/e67c372f-9ff4-4a03-87c0-2b113d156376
 
 1. ✅ Verify that the dropdown or selection menu displays all available Mailchimp lists associated with your Mailchimp account.
 <br/>🚀 **Fixed with Mailchimp API client ~~- Need to get all available lists from a Mailchimp user's account~~**
-2. ‼️ **BLOCKED: Need a second Mailchimp seeded user that's never selected a list to finish the test** Verify that all settings remain hidden until a list is selected and saved from the dropdown.
-3. ‼️ **BLOCKED: Main test complete, but need a second Mailchimp seeded user that's never selected a list to finish the test** Verify on the front end that no form is visible until a list is selected and saved from the dropdown in the settings.
+2. ✅ Verify that all settings remain hidden until a list is selected and saved from the dropdown.
+<br/>🚀 **Fixed with second user that has never selected a list**
+3. ✅ Verify on the front end that no form is visible until a list is selected and saved from the dropdown in the settings.
+<br/>🚀 **Fixed with second user that has never selected a list**
 4. ✅ Select any list from the dropdown and save the settings.
 5. ✅ Verify that the form on the front end appears and functions without any issues.
 
