@@ -265,7 +265,7 @@ https://github.com/mailchimp/wordpress/assets/67687255/e9cd150e-3f5d-4b5b-966b-5
 ### **(Idea)** Ensure default settings options are as expected
 
 
-### ‼️ Mailchimp setting > List Options > Use JavaScript Support?
+### ⚠️ Mailchimp setting > List Options > Use JavaScript Support?
 
 **Test steps:**
 
@@ -280,8 +280,8 @@ https://github.com/mailchimp/wordpress/assets/67687255/e9cd150e-3f5d-4b5b-966b-5
 2. ‼️ **(We can run Cypress in different browsers, but not on different devices)** Verify that form submission and validation behaviors are consistent across different browsers and devices.
 
 Regardless of whether JavaScript support is enabled or disabled, ensure that:
-1. ‼️ **(Blocked until we can control a Mailchimp testing account to populate options needed for validation testing)** - The subscription form continues to collect and process user input correctly.
-2. ‼️ **(Blocked until we can control a Mailchimp testing account to populate options needed for validation testing)** - Error handling mechanisms are in place to notify users of any submission issues.
+1. ⚠️ **(Done, but can't change phone format to US number programmatically to test phone validation)** - The subscription form continues to collect and process user input correctly.
+2. ⚠️ **(Done, but several enhancements and a few bugs regarding error handling)** - Error handling mechanisms are in place to notify users of any submission issues.
 **(NOTE: No validation present for first name, last name, birthday, or company)**
 
 ---
