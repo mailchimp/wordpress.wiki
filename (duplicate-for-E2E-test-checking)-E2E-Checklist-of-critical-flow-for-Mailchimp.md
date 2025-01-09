@@ -98,7 +98,7 @@ https://github.com/user-attachments/assets/e67c372f-9ff4-4a03-87c0-2b113d156376
 <br/>🚀 **Fixed with Mailchimp API client ~~- Need to get all available lists from a Mailchimp user's account~~**
 2. ✅ Verify that all settings remain hidden until a list is selected and saved from the dropdown.
 <br/>🚀 **Fixed with second user that has never selected a list**
-3. ✅ Verify on the front end that no form is visible until a list is selected and saved from the dropdown in the settings.
+3. ⚠️ **(MAY BE REMOVED FROM CYPRESS: This is a "doing it wrong" site owner scenario)** ✅ Verify on the front end that no form is visible until a list is selected and saved from the dropdown in the settings.
 <br/>🚀 **Fixed with second user that has never selected a list**
 4. ✅ Select any list from the dropdown and save the settings.
 5. ✅ Verify that the form on the front end appears and functions without any issues.
@@ -442,7 +442,7 @@ https://github.com/mailchimp/wordpress/assets/67687255/bf60123d-90b0-478f-adb8-6
 **Expected Result:**
 
 1. ‼️ **(BLOCKED: Main test complete, but need a second Mailchimp seeded user to finish the test)** Settings and list selection remain persistent between logging out and logging back in with the same account.
-1. ‼️ **(BLOCKED: Main test complete, but need a second Mailchimp seeded user to finish the test)** The signup form is not displayed on the front end unless a list is selected and saved in the settings. **NOTE: this test is duplicated in the "Your Lists" section)**
+1. ⚠️ **(SKIPPED: This is a "doing it wrong" site owner scenario)** **(BLOCKED: Main test complete, but need a second Mailchimp seeded user to finish the test)** The signup form is not displayed on the front end unless a list is selected and saved in the settings. **NOTE: this test is duplicated in the "Your Lists" section)**
 
 
 ---
