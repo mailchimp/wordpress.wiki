@@ -277,7 +277,7 @@ https://github.com/mailchimp/wordpress/assets/67687255/e9cd150e-3f5d-4b5b-966b-5
 
 **Expected Result:**
 1. ✅ Ensure that JavaScript degrades for users who do not have JavaScript enabled, allowing them to still submit the form using standard HTML form submission methods.
-2. ‼️ **(We can run Cypress in different browsers, but not on different devices)** Verify that form submission and validation behaviors are consistent across different browsers and devices.
+2. ⚠️ **(We can run Cypress in different browsers, but not on different devices)** Verify that form submission and validation behaviors are consistent across different browsers and devices.
 
 Regardless of whether JavaScript support is enabled or disabled, ensure that:
 1. ⚠️ **(Done, but can't change phone format to US number programmatically to test phone validation)** - The subscription form continues to collect and process user input correctly.
@@ -441,7 +441,7 @@ https://github.com/mailchimp/wordpress/assets/67687255/bf60123d-90b0-478f-adb8-6
 
 **Expected Result:**
 
-1. ‼️ **(BLOCKED: Main test complete, but need a second Mailchimp seeded user to finish the test)** Settings and list selection remain persistent between logging out and logging back in with the same account.
+1. ‼️ **(We can test this with the same user)** Settings and list selection remain persistent between logging out and logging back in with the same account.
 1. ⚠️ **(SKIPPED: This is a "doing it wrong" site owner scenario)** **(BLOCKED: Main test complete, but need a second Mailchimp seeded user to finish the test)** The signup form is not displayed on the front end unless a list is selected and saved in the settings. **NOTE: this test is duplicated in the "Your Lists" section)**
 
 
