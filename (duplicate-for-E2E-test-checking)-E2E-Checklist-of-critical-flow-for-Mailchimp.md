@@ -116,7 +116,7 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 </details>
 
 ---
-### ‼️ Create a Signup form using the shortcode
+### ✅ Create a Signup form using the shortcode
 
 **Test Steps:**
 
@@ -132,7 +132,7 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 
 1. ✅ The signup form rendered by the [mailchimpsf_form] shortcode should display correctly on the published post or page.
 1. ✅ The form fields (such as email, name, etc.) should be visibly laid out as configured in the Mailchimp settings.
-1. ‼️ **(BLOCKED: We need to send the confirmation email to a controlled email so we can confirm the subscription)** - Submitting valid data into the form (such as a valid email address) should successfully add the subscriber to the configured Mailchimp audience or list.
+1. ‼️ **(BLOCKED: Test is written, but single opt-in is currently bugged. Fix available in [issue 113](https://github.com/mailchimp/wordpress/issues/113))** - Submitting valid data into the form (such as a valid email address) should successfully add the subscriber to the configured Mailchimp audience or list.
 1. ✅ Error handling: If invalid data is entered or submission fails, appropriate error messages should be displayed as configured in the plugin. - **NOTE: Only email validation is tested, but that's probably within the scope**
 
 
@@ -147,7 +147,7 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 
 </details>
 
-### ‼️ Create a Signup form using the Widget
+### ✅ Create a Signup form using the Widget
 
 **Pre-requisites**
 
@@ -165,7 +165,7 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 
 1. ✅ The Mailchimp widget should be successfully added to the chosen widget area.
 1. ✅ The signup form should display correctly on the website frontend.
-1. ‼️ **(BLOCKED: We need to send the confirmation email to a controlled email so we can confirm the subscription)** - Users should be able to subscribe to the mailing list by entering their details and clicking on the subscribe button.
+1. ‼️ **(BLOCKED: Test is written, but single opt-in is currently bugged. Fix available in [issue 113](https://github.com/mailchimp/wordpress/issues/113))** - Users should be able to subscribe to the mailing list by entering their details and clicking on the subscribe button.
 
 <details>
   <summary>Screenshot</summary>
