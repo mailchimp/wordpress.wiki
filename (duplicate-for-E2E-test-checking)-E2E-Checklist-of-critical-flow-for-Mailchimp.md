@@ -264,8 +264,8 @@ https://github.com/mailchimp/wordpress/assets/67687255/e9cd150e-3f5d-4b5b-966b-5
 
 ### **(Idea)** Ensure default settings options are as expected
 
-
-### ⚠️ Mailchimp setting > List Options > Use JavaScript Support?
+---
+### ✅ Mailchimp setting > List Options > Use JavaScript Support?
 
 **Test steps:**
 
@@ -277,12 +277,29 @@ https://github.com/mailchimp/wordpress/assets/67687255/e9cd150e-3f5d-4b5b-966b-5
 
 **Expected Result:**
 1. ✅ Ensure that JavaScript degrades for users who do not have JavaScript enabled, allowing them to still submit the form using standard HTML form submission methods.
-2. ⚠️ **(We can run Cypress in different browsers, but not on different devices)** Verify that form submission and validation behaviors are consistent across different browsers and devices.
 
 Regardless of whether JavaScript support is enabled or disabled, ensure that:
-1. ⚠️ **(Done, but can't change phone format to US number programmatically to test phone validation)** - The subscription form continues to collect and process user input correctly.
-2. ⚠️ **(Done, but several enhancements and a few bugs regarding error handling)** - Error handling mechanisms are in place to notify users of any submission issues.
-**(NOTE: No validation present for first name, last name, birthday, or company)**
+1. ✅ The subscription form continues to collect and process user input correctly.
+2. ✅ Error handling mechanisms are in place to notify users of any submission issues.
+
+---
+### ⚠️ Merge field validation on FE plugin form
+**(NOTE: We are currently testing some of the merge field validations, but not all. Validation testing can be found in `/e2e/validation/*`)**
+
+**Test steps:**
+
+1. In the Mailchimp testing account ensure one merge field of each possible type is present and set all to "Visible"
+1. Navigate to WordPress Admin Dashboard.
+1. Refresh the integration data by reselecting the "10up" list
+1. Navigate to Settings> Mailchimp setup 
+1. Under "Merge Fields Included" include all the merge fields
+1. Click on "Update subscribe form setting"
+1. Navigate to the FE to submit the form
+
+**Expected Result:**
+1. Ensure that every merge field can submit with valid data.
+1. Ensure that invalid data will trigger a validation error.
+1. Ensure that the validation error message is accurately displayed near the top of the form.
 
 ---
 ### ✅ Mailchimp setting > List Options > Use JavaScript Datepicker?
