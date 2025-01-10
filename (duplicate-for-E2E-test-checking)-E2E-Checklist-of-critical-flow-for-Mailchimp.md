@@ -49,7 +49,8 @@ https://github.com/user-attachments/assets/d2832b15-9142-45e8-b878-22c20a37663a
 </details>
 
 
-### ‼️ Registration
+### ⚠️ Registration
+**NOTE: We can not test this flow until we have an email server that allows us to retrieve the contents of confirmation emails programmatically**
 
 **Test Steps**
 
@@ -65,13 +66,13 @@ https://github.com/user-attachments/assets/d2832b15-9142-45e8-b878-22c20a37663a
 **Expected Results**
 
 1. The account creation form should be displayed with all fields visible and functional.
-2. ‼️ **(We would need an email we can check to verify this)** - A confirmation email should be sent immediately after clicking "Activate Account."
-3. ‼️ **(We would need an email we can check to verify this)** - The email confirmation should successfully activate the account.
-4. ‼️ **(We would need an email we can check to verify this)** - Password setup should be successful, and the user should be redirected to the login page.
-5. ‼️ **(We would need an email we can check to verify this)** - The user should be able to log in with the email and password without errors.
-6. ‼️ **(We would need an email we can check to verify this)** - The user should be prompted to select a Mailchimp plan and proceed without issues.
-7. ‼️ **(We would need an email we can check to verify this)** - After logging in, the subscription list dropdown should display all available Mailchimp lists.
-8. ‼️ **(We would need an email we can check to verify this)** - The user should be able to select a list from the dropdown without issues.
+2. ⚠️ **(We would need an email we can check to verify this)** - A confirmation email should be sent immediately after clicking "Activate Account."
+3. ⚠️ **(We would need an email we can check to verify this)** - The email confirmation should successfully activate the account.
+4. ⚠️ **(We would need an email we can check to verify this)** - Password setup should be successful, and the user should be redirected to the login page.
+5. ⚠️ **(We would need an email we can check to verify this)** - The user should be able to log in with the email and password without errors.
+6. ⚠️ **(We would need an email we can check to verify this)** - The user should be prompted to select a Mailchimp plan and proceed without issues.
+7. ⚠️ **(We would need an email we can check to verify this)** - After logging in, the subscription list dropdown should display all available Mailchimp lists.
+8. ⚠️ **(We would need an email we can check to verify this)** - The user should be able to select a list from the dropdown without issues.
 
 <details>
   <summary>Video_Registraion flow</summary>
@@ -95,7 +96,6 @@ https://github.com/user-attachments/assets/e67c372f-9ff4-4a03-87c0-2b113d156376
 **Expected Result:**
 
 1. ✅ Verify that the dropdown or selection menu displays all available Mailchimp lists associated with your Mailchimp account.
-<br/>🚀 **Fixed with Mailchimp API client ~~- Need to get all available lists from a Mailchimp user's account~~**
 2. ✅ Verify that all settings remain hidden until a list is selected and saved from the dropdown.
 <br/>🚀 **Fixed with second user that has never selected a list**
 3. ⚠️ **(MAY BE REMOVED FROM CYPRESS: This is a "doing it wrong" site owner scenario)** ✅ Verify on the front end that no form is visible until a list is selected and saved from the dropdown in the settings.
@@ -327,9 +327,9 @@ https://github.com/mailchimp/wordpress/assets/67687255/a61ab117-0205-4ae7-9f00-e
 
 If Enabled (Double Opt-In is Recommended):
 
-1. ‼️ **(BLOCKED: We would need an email we can check to verify this)** New subscribers added through the Mailchimp integration plugin will receive an email requesting them to confirm their email address before they are officially added to the subscriber list.
-1. ‼️ **(BLOCKED: We would need an email we can check to verify this)** Verify that the confirmation email is sent promptly after a user subscribes.
-1. ‼️ **(BLOCKED: We would need an email we can check to verify this)** Upon clicking the confirmation link in the email, the subscriber's email address should be confirmed and added to the Mailchimp audience or list.
+1. ⚠️ **(BLOCKED: We would need an email we can check to verify this)** New subscribers added through the Mailchimp integration plugin will receive an email requesting them to confirm their email address before they are officially added to the subscriber list.
+1. ⚠️ **(BLOCKED: We would need an email we can check to verify this)** Verify that the confirmation email is sent promptly after a user subscribes.
+1. ⚠️ **(BLOCKED: We would need an email we can check to verify this)** Upon clicking the confirmation link in the email, the subscriber's email address should be confirmed and added to the Mailchimp audience or list.
 1. **NOTE: There's a bug that will redirect a user to a 404 page when clicking the back link after a successful double optin subscribe**
 
 
