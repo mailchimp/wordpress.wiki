@@ -283,25 +283,6 @@ Regardless of whether JavaScript support is enabled or disabled, ensure that:
 2. ✅ Error handling mechanisms are in place to notify users of any submission issues.
 
 ---
-### ⚠️ Merge field validation on FE plugin form
-**(NOTE: We are currently testing some of the merge field validations, but not all. Validation testing can be found in `/e2e/validation/*`)**
-
-**Test steps:**
-
-1. In the Mailchimp testing account ensure one merge field of each possible type is present and set all to "Visible"
-1. Navigate to WordPress Admin Dashboard.
-1. Refresh the integration data by reselecting the "10up" list
-1. Navigate to Settings> Mailchimp setup 
-1. Under "Merge Fields Included" include all the merge fields
-1. Click on "Update subscribe form setting"
-1. Navigate to the FE to submit the form
-
-**Expected Result:**
-1. Ensure that every merge field can submit with valid data.
-1. Ensure that invalid data will trigger a validation error.
-1. Ensure that the validation error message is accurately displayed near the top of the form.
-
----
 ### ✅ Mailchimp setting > List Options > Use JavaScript Datepicker?
 
 **Test steps:**
@@ -461,7 +442,22 @@ https://github.com/mailchimp/wordpress/assets/67687255/bf60123d-90b0-478f-adb8-6
 1. ‼️ **(We can test this with the same user)** Settings and list selection remain persistent between logging out and logging back in with the same account.
 1. ⚠️ **(SKIPPED: This is a "doing it wrong" site owner scenario)** **(BLOCKED: Main test complete, but need a second Mailchimp seeded user to finish the test)** The signup form is not displayed on the front end unless a list is selected and saved in the settings. **NOTE: this test is duplicated in the "Your Lists" section)**
 
-
 ---
+### ⚠️ Merge field validation on FE plugin form
+**(NOTE: We are currently testing some of the merge field validations, but not all. Validation testing can be found in `/e2e/validation/*`)**
 
+**Test steps:**
+
+1. In the Mailchimp testing account ensure one merge field of each possible type is present and set all to "Visible"
+1. Navigate to WordPress Admin Dashboard.
+1. Refresh the integration data by reselecting the "10up" list
+1. Navigate to Settings> Mailchimp setup 
+1. Under "Merge Fields Included" include all the merge fields
+1. Click on "Update subscribe form setting"
+1. Navigate to the FE to submit the form
+
+**Expected Result:**
+1. Ensure that every merge field can submit with valid data.
+1. Ensure that invalid data will trigger a validation error.
+1. Ensure that the validation error message is accurately displayed near the top of the form.
 
