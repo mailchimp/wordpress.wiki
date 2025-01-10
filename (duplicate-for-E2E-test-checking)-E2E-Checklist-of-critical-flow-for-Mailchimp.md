@@ -361,7 +361,7 @@ If Disabled:
 
 ---
 
-### ‼️ Mailchimp setting > List Options > Include Unsubscribe link?
+### ✅‼️ Mailchimp setting > List Options > Include Unsubscribe link?
 
 **Test steps:**
 
@@ -382,8 +382,9 @@ If Enabled:
 1. ‼️ **(BLOCKED: We would need an email we can check to verify this)** - Emails sent through Mailchimp should include an unsubscribe link that allows recipients to easily opt-out from future communications.
 1. ✅ A: After entering the email address and clicking "Unsubscribe," Mailchimp should process the request and confirm the successful unsubscribe action.
 1. ✅ B: Emails that were never subscribed to the list should not be able to unsubscribe
-1. ⚠️ C: **NOTE: We can not set the "return to website" URL from the Mailchimp plugin or through the API. This is documented in issue [#91](https://github.com/mailchimp/wordpress/issues/91) and [#92](https://github.com/mailchimp/wordpress/issues/92). The user must set the "return to website" URL from their Mailchimp account. Default behavior is the "return to website" goes to a 404 landing page.**
-1. ‼️ **(We need a way to check the Mailchimp account to verify the contact)** - Upon searching for the email address in the Mailchimp audience or list, the status should reflect as "Unsubscribed".
+1. ⚠️ C: Clicking the "return to website" link should sent the user back to the website.
+<br/>**NOTE: We can not set the "return to website" URL from the Mailchimp plugin or through the API. This is documented in issue [#91](https://github.com/mailchimp/wordpress/issues/91) and [#92](https://github.com/mailchimp/wordpress/issues/92). The user must set the "return to website" URL from their Mailchimp account. Default behavior is the "return to website" goes to a 404 landing page.**
+1. ✅ Upon searching for the email address in the Mailchimp audience or list, the status should reflect as "Unsubscribed".
 
 If Disabled:
 1. The "unsubscribe from list" link should disappear.
