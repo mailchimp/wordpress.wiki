@@ -423,7 +423,7 @@ https://github.com/mailchimp/wordpress/assets/67687255/bf60123d-90b0-478f-adb8-6
 
 ---
 
-### ‼️ Ensure settings persist between logging out and logging back in
+### ✅ Ensure settings persist between logging out and logging back in
 
 **Test Steps:**
 
@@ -440,8 +440,8 @@ https://github.com/mailchimp/wordpress/assets/67687255/bf60123d-90b0-478f-adb8-6
 
 **Expected Result:**
 
-1. ‼️ **(We can test this with the same user)** Settings and list selection remain persistent between logging out and logging back in with the same account.
-1. ⚠️ **(SKIPPED: This is a "doing it wrong" site owner scenario)** **(BLOCKED: Main test complete, but need a second Mailchimp seeded user to finish the test)** The signup form is not displayed on the front end unless a list is selected and saved in the settings. **NOTE: this test is duplicated in the "Your Lists" section)**
+1. ✅ Settings and list selection remain persistent between logging out and logging back in with the same account.
+1. ⚠️ **SKIPPED: This is a "doing it wrong" site owner scenario** The signup form is not displayed on the front end unless a list is selected and saved in the settings. **NOTE: this test is duplicated in the "Your Lists" section)**
 
 ---
 ### ⚠️ Merge field validation on FE plugin form
