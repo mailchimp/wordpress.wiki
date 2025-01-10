@@ -50,7 +50,7 @@ https://github.com/user-attachments/assets/d2832b15-9142-45e8-b878-22c20a37663a
 
 
 ### ⚠️ Registration
-**NOTE: We can not test this flow until we have an email server that allows us to retrieve the contents of confirmation emails programmatically**
+**BLOCKED: We can not test this flow until we have an email server that allows us to retrieve the contents of confirmation emails programmatically**
 
 **Test Steps**
 
@@ -66,13 +66,13 @@ https://github.com/user-attachments/assets/d2832b15-9142-45e8-b878-22c20a37663a
 **Expected Results**
 
 1. The account creation form should be displayed with all fields visible and functional.
-2. ⚠️ **(We would need an email we can check to verify this)** - A confirmation email should be sent immediately after clicking "Activate Account."
-3. ⚠️ **(We would need an email we can check to verify this)** - The email confirmation should successfully activate the account.
-4. ⚠️ **(We would need an email we can check to verify this)** - Password setup should be successful, and the user should be redirected to the login page.
-5. ⚠️ **(We would need an email we can check to verify this)** - The user should be able to log in with the email and password without errors.
-6. ⚠️ **(We would need an email we can check to verify this)** - The user should be prompted to select a Mailchimp plan and proceed without issues.
-7. ⚠️ **(We would need an email we can check to verify this)** - After logging in, the subscription list dropdown should display all available Mailchimp lists.
-8. ⚠️ **(We would need an email we can check to verify this)** - The user should be able to select a list from the dropdown without issues.
+2. ⚠️ **(BLOCKED: We would need an email we can check to verify this)** - A confirmation email should be sent immediately after clicking "Activate Account."
+3. ⚠️ **(BLOCKED: We would need an email we can check to verify this)** - The email confirmation should successfully activate the account.
+4. ⚠️ **(BLOCKED: We would need an email we can check to verify this)** - Password setup should be successful, and the user should be redirected to the login page.
+5. ⚠️ **(BLOCKED: We would need an email we can check to verify this)** - The user should be able to log in with the email and password without errors.
+6. ⚠️ **(BLOCKED: We would need an email we can check to verify this)** - The user should be prompted to select a Mailchimp plan and proceed without issues.
+7. ⚠️ **(BLOCKED: We would need an email we can check to verify this)** - After logging in, the subscription list dropdown should display all available Mailchimp lists.
+8. ⚠️ **(BLOCKED: We would need an email we can check to verify this)** - The user should be able to select a list from the dropdown without issues.
 
 <details>
   <summary>Video_Registraion flow</summary>
@@ -132,7 +132,7 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 
 1. ✅ The signup form rendered by the [mailchimpsf_form] shortcode should display correctly on the published post or page.
 1. ✅ The form fields (such as email, name, etc.) should be visibly laid out as configured in the Mailchimp settings.
-1. ‼️ **(BLOCKED: Test is written, but single opt-in is currently bugged. Fix available in [issue 113](https://github.com/mailchimp/wordpress/issues/113))** - Submitting valid data into the form (such as a valid email address) should successfully add the subscriber to the configured Mailchimp audience or list.
+1. ‼️ **(BUG: Test is written, but single opt-in is currently bugged. Fix available in [issue 113](https://github.com/mailchimp/wordpress/issues/113))** - Submitting valid data into the form (such as a valid email address) should successfully add the subscriber to the configured Mailchimp audience or list.
 1. ✅ Error handling: If invalid data is entered or submission fails, appropriate error messages should be displayed as configured in the plugin. - **NOTE: Only email validation is tested, but that's probably within the scope**
 
 
@@ -165,7 +165,7 @@ https://github.com/user-attachments/assets/43e52798-3ca1-45ed-af8d-dfe54d6a388e
 
 1. ✅ The Mailchimp widget should be successfully added to the chosen widget area.
 1. ✅ The signup form should display correctly on the website frontend.
-1. ‼️ **(BLOCKED: Test is written, but single opt-in is currently bugged. Fix available in [issue 113](https://github.com/mailchimp/wordpress/issues/113))** - Users should be able to subscribe to the mailing list by entering their details and clicking on the subscribe button.
+1. ‼️ **(BUG: Test is written, but single opt-in is currently bugged. Fix available in [issue 113](https://github.com/mailchimp/wordpress/issues/113))** - Users should be able to subscribe to the mailing list by entering their details and clicking on the subscribe button.
 
 <details>
   <summary>Screenshot</summary>
@@ -379,7 +379,7 @@ If Disabled:
 
 If Enabled:
 
-1. ‼️ **(BLOCKED: We would need an email we can check to verify this)** - Emails sent through Mailchimp should include an unsubscribe link that allows recipients to easily opt-out from future communications.
+1. ⚠️ **(BLOCKED: We would need an email we can check to verify this)** - Emails sent through Mailchimp should include an unsubscribe link that allows recipients to easily opt-out from future communications.
 1. ✅ A: After entering the email address and clicking "Unsubscribe," Mailchimp should process the request and confirm the successful unsubscribe action.
 1. ✅ B: Emails that were never subscribed to the list should not be able to unsubscribe
 1. ⚠️ C: Clicking the "return to website" link should sent the user back to the website.
