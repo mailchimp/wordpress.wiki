@@ -379,10 +379,10 @@ If Disabled:
 
 If Enabled:
 
-1. ‼️ **(We would need an email we can check to verify this)** - Emails sent through Mailchimp should include an unsubscribe link that allows recipients to easily opt-out from future communications.
+1. ‼️ **(BLOCKED: We would need an email we can check to verify this)** - Emails sent through Mailchimp should include an unsubscribe link that allows recipients to easily opt-out from future communications.
 1. ✅ A: After entering the email address and clicking "Unsubscribe," Mailchimp should process the request and confirm the successful unsubscribe action.
 1. ✅ B: Emails that were never subscribed to the list should not be able to unsubscribe
-1. ‼️ C: **NOTE: There's a [bug](https://github.com/mailchimp/wordpress/issues/91) that will redirect a user to a 404 page when clicking the back link. Can't write test for this until it's fixed.**
+1. ⚠️ C: **NOTE: We can not set the "return to website" URL from the Mailchimp plugin or through the API. This is documented in issue [#91](https://github.com/mailchimp/wordpress/issues/91) and [#92](https://github.com/mailchimp/wordpress/issues/92). The user must set the "return to website" URL from their Mailchimp account. Default behavior is the "return to website" goes to a 404 landing page.**
 1. ‼️ **(We need a way to check the Mailchimp account to verify the contact)** - Upon searching for the email address in the Mailchimp audience or list, the status should reflect as "Unsubscribed".
 
 If Disabled:
@@ -445,7 +445,7 @@ https://github.com/mailchimp/wordpress/assets/67687255/bf60123d-90b0-478f-adb8-6
 
 ---
 ### ⚠️ Merge field validation on FE plugin form
-**(NOTE: We are currently testing some of the merge field validations, but not all. Validation testing can be found in `/e2e/validation/*`)**
+**NOTE: We are currently testing some of the merge field validations, but not all. Validation testing can be found in `/e2e/validation/*`**
 
 **Test steps:**
 
