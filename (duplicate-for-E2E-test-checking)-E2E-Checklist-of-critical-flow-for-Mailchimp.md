@@ -312,7 +312,8 @@ https://github.com/mailchimp/wordpress/assets/67687255/a61ab117-0205-4ae7-9f00-e
 
 ---
 
-### ‼️ Mailchimp setting > List Options > Use Double Opt-In (Recommended)?
+### ⚠️ Mailchimp setting > List Options > Use Double Opt-In (Recommended)?
+**NOTE: We can not test this flow until we have an email server that allows us to retrieve the contents of confirmation emails programmatically**
 
 **Test steps:**
 
@@ -326,9 +327,9 @@ https://github.com/mailchimp/wordpress/assets/67687255/a61ab117-0205-4ae7-9f00-e
 
 If Enabled (Double Opt-In is Recommended):
 
-1. ‼️ **(We would need an email we can check to verify this)** New subscribers added through the Mailchimp integration plugin will receive an email requesting them to confirm their email address before they are officially added to the subscriber list.
-1. ‼️ **(We would need an email we can check to verify this)** Verify that the confirmation email is sent promptly after a user subscribes.
-1. ‼️ **(We would need an email we can check to verify this)** Upon clicking the confirmation link in the email, the subscriber's email address should be confirmed and added to the Mailchimp audience or list.
+1. ‼️ **(BLOCKED: We would need an email we can check to verify this)** New subscribers added through the Mailchimp integration plugin will receive an email requesting them to confirm their email address before they are officially added to the subscriber list.
+1. ‼️ **(BLOCKED: We would need an email we can check to verify this)** Verify that the confirmation email is sent promptly after a user subscribes.
+1. ‼️ **(BLOCKED: We would need an email we can check to verify this)** Upon clicking the confirmation link in the email, the subscriber's email address should be confirmed and added to the Mailchimp audience or list.
 1. **NOTE: There's a bug that will redirect a user to a 404 page when clicking the back link after a successful double optin subscribe**
 
 
