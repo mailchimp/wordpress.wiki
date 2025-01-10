@@ -339,7 +339,7 @@ If Disabled:
 
 ---
 
-### ‼️ Mailchimp setting > List Options > Update existing subscribers?
+### ✅ Mailchimp setting > List Options > Update existing subscribers?
 
 **Test steps:**
 
@@ -352,12 +352,12 @@ If Disabled:
 **Expected Result:**
 If Enabled:
 
-1. ‼️ - Existing subscriber records in the Mailchimp audience or list should be updated with the new information.
-2. ‼️ **(We need a way to check the Mailchimp account to verify the contact)** - Verify that existing subscriber data is updated accurately without creating duplicate records.
+1. ✅ - Existing subscriber records in the Mailchimp audience or list should be updated with the new information.
+2. ✅ - Verify that existing subscriber data is updated accurately without creating duplicate records.
 
 If Disabled:
 
-2. ‼️ **(BUG: The test is written, but this is currently bugged. Existing contacts will pass FE form validation even if update existing option is turned off. Fix in [issue 113](https://github.com/mailchimp/wordpress/issues/113).)** - New data submitted via the plugin should not update existing subscriber records in the Mailchimp audience or list.
+2. ‼️ **(BUG: The test is written, but this is currently bugged. Existing contacts will pass FE form validation even if update existing option is turned off. Fix in [issue 113](https://github.com/mailchimp/wordpress/issues/113) scheduled for 1.7.0.)** - New data submitted via the plugin should not update existing subscriber records in the Mailchimp audience or list.
 
 ---
 
