@@ -696,4 +696,51 @@ https://github.com/user-attachments/assets/e7b61ab7-1607-4711-a524-ffee09b1456a
 
 ---
 
+**Validate Phone Number Input for Correct Format in Mailchimp Form**
 
+**Test Steps**
+
+Set Up Phone Number Format in Mailchimp
+
+1. Log into the test Mailchimp account.
+2. Navigate to Lists → Settings → Merge Tags.
+3. Change the Phone Number format to US format.
+
+Update Mailchimp Data in WP
+
+4. Log into WordPress and go to Mailchimp settings.
+5. Click "Update List" to refresh the Mailchimp data.
+6. Ensure that the Phone Number merge field is included.
+7. Navigate to the Frontend (FE) Form
+
+8. Open the Mailchimp subscription form on the frontend.
+9. Attempt to submit the form with various invalid phone number inputs.
+
+| Test Input            | Expected Result | Error Message                                |
+|-----------------------|----------------|---------------------------------------------|
+| abc1234567           | ❌ Fail         | "Phone number must contain only numbers."  |
+| 123-456-789A         | ❌ Fail         | "Phone number must contain only numbers."  |
+| 123@456#7890         | ❌ Fail         | "Phone number must contain only numbers."  |
+| 123 456 7890 (extra spaces) | ❌ Fail | "Phone number must not contain spaces."    |
+| 1 3 - 12 - 234       | ❌ Fail         | "Phone number does not have enough digits." |
+| --1234567890         | ❌ Fail         | "Phone number format is incorrect."        |
+| 123(456)7890))       | ❌ Fail         | "Phone number format is incorrect."        |
+| +1 123-456-7890      | ✅ Pass         | No error, valid phone format.              |
+| 1234567890           | ✅ Pass         | No error, valid phone format.              |
+
+
+**Expected Result:**
+
+1. The phone number field should only accept numbers (0–9).
+1. Any letters, special characters, excessive spaces, or incorrect formatting should trigger a clear and specific error message.
+1. Valid US phone numbers should be accepted without errors.
+
+<details>
+  <summary>Video</summary>
+
+https://github.com/user-attachments/assets/cb745f77-6bb6-4b7d-bc86-80498c029e3f
+
+</details>
+
+
+---
