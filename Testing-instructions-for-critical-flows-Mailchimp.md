@@ -494,3 +494,37 @@ https://github.com/user-attachments/assets/75fe4fba-16f0-4c44-be1a-e3bbe1024205
 
 ---
 
+### Ensure Pending Users Remain Pending When Updating Information with Double Opt-In Enabled
+
+**Test Steps:**
+
+1. Log in to the WordPress admin panel.
+1. Navigate to Mailchimp WP Plugin Settings.
+1. Enable Double Opt-In.
+1. Enable "Update Existing Subscribers?".
+1. Save the settings if any changes were made.
+1. Open the frontend (FE) of the website where the Mailchimp form is embedded.
+1. Sign up using a new email address (e.g., testuser+pending@10up.com).
+1. Do not confirm the email when the confirmation email is received.
+1. Log in to your Mailchimp account and verify that the contact is in a pending state and not fully added to the audience.
+1. Go back to the form and sign up again with the same email address, but modify some other details (e.g., name, phone number).
+1. Check your email inbox and verify that you do not receive another confirmation email.
+1. Confirm the original confirmation email received in Step 8.
+1. Log in to Mailchimp and verify that the contact has been created and includes the updated information entered in Step 10.
+
+
+**Expected Result:**
+
+1. A pending subscriber should not be duplicated when updating information.
+1. The user should not receive another confirmation email after updating their details.
+1. Once the original confirmation email is confirmed, the contact should be created in Mailchimp with the updated details.
+
+<details>
+  <summary>Video</summary>
+
+https://github.com/user-attachments/assets/aea4dd32-a004-4035-aca3-07b8070765ad
+
+</details>
+
+---
+
