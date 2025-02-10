@@ -636,9 +636,64 @@ https://github.com/user-attachments/assets/4758acc5-de82-440d-b1a9-66517b3b3706
 
 </details>
 
+---
+
+### Prevent Fatal Error When US Phone Number or Address Is Not Included in Mailchimp Form
+
+**Test steps:**
+
+**Phone Number Validation**
+
+1. Log into the test Mailchimp account.
+1. Navigate to Lists → Settings → Merge Tags.
+1. Set the Phone Number format to US Style.
+
+**Update Mailchimp Data in WP**
+
+1. Log into WordPress and go to Mailchimp settings.
+1. Click "Update List" to refresh the Mailchimp data.
+1. Ensure that Phone Number is NOT included in the Merge Fields list.
+
+**Submit the Form Without Phone Number**
+
+1. Go to the frontend signup form.
+1. Fill out the form using only the email field (other merge fields are optional).
+1. Click Submit.
+
+**Expected Result: **
+
+The form should submit successfully without a fatal error.
+
+**Address Validation**
+
+**With Address Enabled in Mailchimp**
+
+1. Log into Mailchimp and ensure Address is an included merge field.
+1. Fill out the frontend signup form, including the address field.
+1. Click Submit.
+
+**Expected Result: **
+
+The form should submit successfully. 
+
+**Without Address in Mailchimp**
+
+1. Log into Mailchimp and remove the Address field from merge fields.
+1. Go to the frontend signup form and fill it out without an address field.
+1. Click Submit.
+
+**Expected Result:** 
+
+The form should submit successfully, without errors.
 
 
+<details>
+  <summary>Video</summary>
 
+https://github.com/user-attachments/assets/e7b61ab7-1607-4711-a524-ffee09b1456a
 
+</details>
+
+---
 
 
