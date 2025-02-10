@@ -696,7 +696,7 @@ https://github.com/user-attachments/assets/e7b61ab7-1607-4711-a524-ffee09b1456a
 
 ---
 
-**Validate Phone Number Input for Correct Format in Mailchimp Form**
+### **Validate Phone Number Input for Correct Format in Mailchimp Form**
 
 **Test Steps**
 
