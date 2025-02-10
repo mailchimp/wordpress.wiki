@@ -560,7 +560,7 @@ https://github.com/user-attachments/assets/999e459e-ae01-4fa4-8830-b027434edf9d
 
 ----
 
-Ensure Any Existing Subscriber (Subscribed, Unsubscribed, Pending) Cannot Sign Up When "Update Existing Subscriber?" is Disabled.
+### Ensure Any Existing Subscriber (Subscribed, Unsubscribed, Pending) Cannot Sign Up When "Update Existing Subscriber?" is Disabled.
 
 **Test Steps:**
 
