@@ -436,7 +436,7 @@ https://github.com/mailchimp/wordpress/assets/67687255/bf60123d-90b0-478f-adb8-6
 
 ---
 
-Convert Mailchimp Shortcode to Gutenberg Block
+### Convert Mailchimp Shortcode to Gutenberg Block
 
 **Test steps:**
 
