@@ -660,7 +660,7 @@ https://github.com/user-attachments/assets/4758acc5-de82-440d-b1a9-66517b3b3706
 1. Fill out the form using only the email field (other merge fields are optional).
 1. Click Submit.
 
-**Expected Result: **
+**Expected Result**
 
 The form should submit successfully without a fatal error.
 
@@ -672,7 +672,7 @@ The form should submit successfully without a fatal error.
 1. Fill out the frontend signup form, including the address field.
 1. Click Submit.
 
-**Expected Result: **
+**Expected Result**
 
 The form should submit successfully. 
 
@@ -682,7 +682,7 @@ The form should submit successfully.
 1. Go to the frontend signup form and fill it out without an address field.
 1. Click Submit.
 
-**Expected Result:** 
+**Expected Result** 
 
 The form should submit successfully, without errors.
 
