@@ -528,3 +528,34 @@ https://github.com/user-attachments/assets/aea4dd32-a004-4035-aca3-07b8070765ad
 
 ---
 
+### Ensure Existing Subscribers Cannot Sign Up Again When "Update Existing Subscriber?" is Disabled
+
+**Test Steps:**
+
+1. Log in to the WordPress admin panel.
+1. Navigate to Mailchimp WP Plugin Settings.
+1. Disable "Update Existing Subscriber?".
+1. Save the settings if any changes were made.
+1. Open the frontend (FE) where the Mailchimp subscription form is embedded.
+1. Sign up using a new email address (e.g., testuser@10up.com).
+1. Verify that the new subscriber is successfully added to the Mailchimp audience.
+1. Attempt to sign up again using the same email address.
+1. Check if the system displays an error message:
+1. Expected error: "This email address has already been subscribed to this list."
+
+**Expected Result:**
+
+* The first signup attempt should be successful.
+* The second signup attempt with the same email should fail, and an error message should be displayed.
+* The subscriber's details in Mailchimp should remain unchanged.
+
+
+<details>
+  <summary>Video</summary>
+
+https://github.com/user-attachments/assets/999e459e-ae01-4fa4-8830-b027434edf9d
+
+</details>
+
+
+----
