@@ -587,5 +587,29 @@ https://github.com/user-attachments/assets/cb54a473-b86c-43a6-b940-de1cb1727c4f
 
 ---
 
+Merge Fields Not Marked as "Visible?" Should Not Appear in WP Mailchimp Settings
+
+**Test steps:**
+
+1. Uncheck the "Visible?" column in a sampling of merge fields in the test user Mailchimp account
+1. On the Mailchimp WP settings page click "Update List" to refresh the data from Mailchimp
+1. In the "Merge Fields Included" section, you should only see checkboxes for the merge fields that have the "Visible?" column checked in the Mailchimp account
+1. (optional) Navigate to the front end to ensure that the non visible merge fields do not display.
+
+
+**Expected Result:**
+ 
+- The **"Merge Fields Included"** section in the Mailchimp WP settings should **only display checkboxes** for merge fields that have the **"Visible?"** column checked in Mailchimp.  
+- Any merge fields with the **"Visible?"** column **unchecked** in Mailchimp should **not** appear in the list of available merge fields in the WP settings.  
+- *(Optional)* On the frontend signup form, non-visible merge fields should **not be displayed** for users filling out the form.  
+
+<details>
+  <summary>Video</summary>
+
+https://github.com/user-attachments/assets/bfefeb9a-53df-4499-be6c-018440310e45
+
+</details>
+
+
 
 
