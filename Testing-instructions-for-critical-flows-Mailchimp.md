@@ -559,3 +559,33 @@ https://github.com/user-attachments/assets/999e459e-ae01-4fa4-8830-b027434edf9d
 
 
 ----
+
+Ensure Any Existing Subscriber (Subscribed, Unsubscribed, Pending) Cannot Sign Up When "Update Existing Subscriber?" is Disabled.
+
+**Test Steps:**
+
+1. Turn "Update Existing Subscriber?" off in the Mailchimp WP settings
+1. subscribed - Sign up with an already subscribed email on the FE submission form. You should see "This email address has already been subscribed to this list."
+1. unsubscribed - Sign up with an email that has been unsubscribed from this list. You should see "This email address has already been subscribed to this list."
+1. Enable Double Opt-In
+1. Sign up with a new email
+1. DO NOT CONFIRM THE EMAIL
+1. pending - Try signing up again with the email. You should see "This email address has already been subscribed to this list."
+
+**Expected Result:**
+
+1. Subscribed users cannot sign up again and receive an error.
+1. Unsubscribed users cannot sign up again and receive an error.
+1. Pending users cannot sign up again and receive an error.
+
+<details>
+  <summary>Video</summary>
+
+https://github.com/user-attachments/assets/cb54a473-b86c-43a6-b940-de1cb1727c4f
+
+</details>
+
+---
+
+
+
