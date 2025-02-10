@@ -611,5 +611,34 @@ https://github.com/user-attachments/assets/bfefeb9a-53df-4499-be6c-018440310e45
 </details>
 
 
+### Required Field Does Not Display as Required in WP Mailchimp Settings Page
+
+**Test Steps:**
+
+1. Log into the test user Mailchimp account.
+1. Set a sampling of merge fields to "Required" in Mailchimp.
+1. Log into the WordPress site and navigate to the Mailchimp settings page.
+1. Click "Update List" to refresh the Mailchimp data.
+1. Scroll down to the Merge Field Tags section.
+1. Verify whether the "Required" labels correctly reflect the settings from the Mailchimp account.
+
+**Expected Result:**
+
+1. Fields that were marked as "Required" in Mailchimp should be labeled as "Required" in the Merge Field Tags section of WP Mailchimp settings.
+1. Fields that were not required in Mailchimp should not display a "Required" label.
+1. If any required fields do not show as required, it should be reported as a bug.
+
+
+<details>
+  <summary>Video</summary>
+
+https://github.com/user-attachments/assets/4758acc5-de82-440d-b1a9-66517b3b3706
+
+</details>
+
+
+
+
+
 
 
