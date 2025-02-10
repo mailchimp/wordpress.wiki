@@ -464,3 +464,33 @@ The shortcode should be transformed into a Mailchimp Gutenberg block instead of 
 
 ---
 
+### Ensure Double Opt-In is Not Triggered When Disabled
+
+**Test Steps:**
+
+1. Log in to the WordPress admin panel.
+1. Navigate to Mailchimp WP Plugin Settings.
+1. Ensure that Double Opt-In is disabled in the settings.
+1. Save the settings.
+1. Open the frontend (FE) of the website where the Mailchimp form is embedded.
+1. Fill in the form with a test email address you control (e.g., max.garceau+newsubmission@10up.com).
+1. Submit the form.
+1. Check your email inbox to verify whether a confirmation email is received.
+1. Log in to your Mailchimp account and check the contact list.
+1. Verify that the submitted email address is added without requiring confirmation.
+
+**Expected Result:**
+
+1. No confirmation email should be sent to the submitted email address.
+1. The contact should be immediately added to the Mailchimp audience/list without requiring any action from the user.
+
+
+<details>
+  <summary>Video</summary>
+
+https://github.com/user-attachments/assets/75fe4fba-16f0-4c44-be1a-e3bbe1024205
+
+</details>
+
+---
+
