@@ -436,4 +436,31 @@ https://github.com/mailchimp/wordpress/assets/67687255/bf60123d-90b0-478f-adb8-6
 
 ---
 
+Convert Mailchimp Shortcode to Gutenberg Block
+
+**Test steps:**
+
+1. Navigate to Posts → Add New.
+1. Ensure the Classic Editor is enabled.
+1. Insert the following Mailchimp shortcode inside the post content:
+1. [mailchimpsf_form]
+1. Save the post as a Draft or Publish it.
+1. Navigate to Plugin > turn Classic Editor off (Switch to Block Editor).
+1. Open the previously created post in the Block Editor.
+1. Click the "Convert to blocks" button that appears in the post editor.
+1. Observe the converted content.
+
+**Expected Result:**
+
+The shortcode should be transformed into a Mailchimp Gutenberg block instead of remaining as raw shortcode text.
+
+<details>
+  <summary>Screenshot</summary>
+
+![397449395-cf133bbe-15c3-44d8-a0ef-5b5dc7ef14ff](https://github.com/user-attachments/assets/cfc849b8-1072-4ca7-acfc-c29e5e101390)
+
+
+</details>
+
+---
 
