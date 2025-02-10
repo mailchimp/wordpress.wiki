@@ -587,7 +587,7 @@ https://github.com/user-attachments/assets/cb54a473-b86c-43a6-b940-de1cb1727c4f
 
 ---
 
-Merge Fields Not Marked as "Visible?" Should Not Appear in WP Mailchimp Settings
+### Merge Fields Not Marked as "Visible?" Should Not Appear in WP Mailchimp Settings
 
 **Test steps:**
 
