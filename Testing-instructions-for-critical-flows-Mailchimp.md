@@ -744,3 +744,126 @@ https://github.com/user-attachments/assets/cb745f77-6bb6-4b7d-bc86-80498c029e3f
 
 
 ---
+----
+----
+
+
+
+### Analytics submenu appears when Mailchimp account is connected
+
+**Test Steps**
+
+1. Log in to WordPress as an administrator.
+2. Connect a valid Mailchimp account via **Mailchimp → Form Settings**.
+3. After the account is successfully connected, open the **Mailchimp** admin menu.
+
+**Expected Result**
+
+* An **Analytics** submenu is displayed under the **Mailchimp** admin menu.
+* The **Analytics** submenu appears alongside **Form Settings**.
+
+-----
+
+### Analytics submenu is hidden when no account is connected
+
+**Test Steps**
+
+1. Log in to WordPress as an administrator.
+2. Ensure no Mailchimp account is connected.
+3. Open the **Mailchimp** admin menu.
+
+**Expected Result**
+
+* The **Analytics** submenu is **not** displayed under the **Mailchimp** admin menu.
+* Only the available menu items for an unconnected account are shown.
+
+----
+
+
+### 'Form Settings' label replaces the default submenu label
+
+**Test Steps**
+
+1. Log in to WordPress as an administrator.
+2. Connect a valid Mailchimp account.
+3. Open the **Mailchimp** admin menu.
+4. Inspect the first submenu item.
+
+**Expected Result**
+
+* The first submenu item is labeled **Form Settings**.
+* The submenu label **Analytics** is not used as the first/default menu item.
+
+-----
+
+
+### Analytics page loads Chart.js assets only on the Analytics admin page
+
+**Test Steps**
+
+1. Log in to WordPress as an administrator.
+2. Navigate to any WordPress admin page other than **Mailchimp → Analytics**.
+3. Open the browser's **Network** tab (or inspect the page source).
+4. Verify that `chart.umd.min.js` and `analytics.css` are **not** loaded.
+5. Navigate to **Mailchimp → Analytics**.
+6. Refresh the page if necessary.
+7. Check the **Network** tab (or page source) again.
+
+**Expected Result**
+
+* `chart.umd.min.js` and `analytics.css` are loaded **only** on the **Mailchimp → Analytics** page.
+* These assets are **not** enqueued on other WordPress admin pages.
+
+----
+
+### Non-admin users cannot access the Analytics page
+
+**Test Steps**
+
+1. Log in to WordPress as an **Editor** or **Subscriber**.
+2. Attempt to access the **Mailchimp → Analytics** page directly by entering its admin URL in the browser.
+3. Observe the result.
+
+**Expected Result**
+
+* Access to the **Analytics** page is denied.
+* The user is either redirected to an appropriate admin page or shown a permissions error (e.g., "Sorry, you are not allowed to access this page.").
+
+----
+
+### Audience Overview block displays total subscribers for the selected list
+
+**Test Steps**
+
+1. Log in to WordPress as an administrator.
+2. Navigate to **Mailchimp → Analytics**.
+4. Wait for the analytics data to load.
+5. Compare the **Total Subscribers** count with the corresponding value in the Mailchimp dashboard.
+
+**Expected Result**
+
+* The **Total Subscribers** is displayed.
+* The displayed subscriber count matches the value shown for the selected audience in the Mailchimp dashboard.
+----
+
+### Audience Overview block updates when a different list is selected
+
+**Test Steps**
+
+2. Navigate to **Mailchimp → Analytics**.
+3. Note the current values displayed in the **Audience Overview** section (e.g., Total Subscribers).
+4. Select a different audience from the **Audience** dropdown.
+5. Wait for the analytics data to refresh.
+
+**Expected Result**
+
+* The **Audience Overview** section refreshes automatically.
+* All displayed values (e.g., Total Subscribers and other audience metrics) update to reflect the newly selected audience.
+* The displayed data matches the corresponding values for the selected audience in the Mailchimp dashboard.
+
+---
+
+
+
+
+
